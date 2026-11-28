@@ -1,16 +1,36 @@
 {
-  "entry": {
-    "aps": 0.0,
-    "battles": 0,
-    "bot": "RamFire 1.0.0",
-    "epoch": 1,
-    "name": "RamFire",
-    "owner": "flemming-n-larsen",
-    "pairings": 0,
-    "platform": "JVM",
-    "version": "1.0.0"
+  "bot": "RamFire 1.0.0",
+  "gameTypes": {
+    "1v1": {
+      "entry": {
+        "aps": 2.3824,
+        "battles": 10,
+        "bot": "RamFire 1.0.0",
+        "epoch": 1,
+        "name": "RamFire",
+        "owner": "flemming-n-larsen",
+        "pairings": 2,
+        "platform": "JVM",
+        "version": "1.0.0"
+      },
+      "projectionId": "203ba85f6e5109af309e99c3f29026b738b28f7be714ad78edede5ee8636e6d1"
+    },
+    "melee": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "RamFire 1.0.0",
+        "epoch": 1,
+        "name": "RamFire",
+        "owner": "flemming-n-larsen",
+        "pairings": 0,
+        "platform": "JVM",
+        "version": "1.0.0"
+      },
+      "projectionId": "95e02131fb20369d5c322c3a4abc42a4cd65b11772b833e035514e1bafa97273"
+    }
   },
-  "gameType": "melee",
-  "projectionId": "95e02131fb20369d5c322c3a4abc42a4cd65b11772b833e035514e1bafa97273",
-  "schemaVersion": 1
+  "name": "RamFire",
+  "schemaVersion": 2,
+  "version": "1.0.0"
 }

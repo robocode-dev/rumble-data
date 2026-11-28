@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Hold a result batch open instead of rejecting it when the fault is in the Rumble's own data, such as an invalid catalog or a missing moderation file: rejecting a whole batch stops the contributor's program from sending, so only a fault in the batch itself does that now. The run fails visibly and the batch is read again once the data is repaired.
+- Reject only the one result whose completion time does not start with a `YYYY-MM-DD` date, instead of the whole batch.
+- Keep each game type in a bot's own ranking file: a bot ranked in several game types showed only the last one.
+- Show bot names on the rankings dashboard as text, never as HTML, and warn on the result form never to paste a token, a sign-in code or another secret.
 - Rank each bot only in the game types its catalog entry declares (`gameTypes`), in leaderboards, matchmaking advice and result validation; an entry without declared game types still plays every game type of its kind.
 
 - Show a public Beta notice with a feedback link at the top of the rankings dashboard.

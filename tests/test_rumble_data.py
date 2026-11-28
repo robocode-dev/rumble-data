@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -19,7 +20,7 @@ from compact import compact
 from ingest import ingest
 from publication import publish_current, rollover
 from sync_catalog import sync, synchronized_catalog
-from validate import ValidationError, engine_pin
+from validate import RepositoryError, ValidationError, engine_pin
 
 
 class RumbleDataTests(unittest.TestCase):
@@ -143,6 +144,56 @@ class RumbleDataTests(unittest.TestCase):
     def testArch_successful_receipts_follow_fact_publication(self) -> None:
         workflow = (ROOT / ".github/workflows/ingest.yml").read_text(encoding="utf-8")
         self.assertLess(workflow.index("git push"), workflow.index("gh issue comment"))
+
+    def run_ingest(self, envelope: object) -> subprocess.CompletedProcess:
+        """Run the ingest command as the workflow does and return its exit code and output."""
+        self.write("inbox/envelope.json", envelope)
+        return subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "ingest.py"), "--root", str(self.root), "--account", "alice", "--input", str(self.root / "inbox/envelope.json")],
+            capture_output=True, text=True, check=False,
+        )
+
+    def testRDA001_IntegrationNegative_a_repository_fault_holds_the_batch_and_never_refuses_it(self) -> None:
+        # A refusal stops the contributor's program from sending, so a fault in the repository's own inputs must not give one.
+        self.write("catalog.json", {"schemaVersion": 1, "bots": [
+            {"name": "Alpha", "version": "1.0", "status": "active"}, {"name": "Alpha", "version": "1.0", "status": "active"},
+        ]})
+        with self.assertRaises(RepositoryError):
+            ingest(self.root, self.envelope(), account="alice")
+        held = self.run_ingest(self.envelope())
+        self.assertEqual(2, held.returncode, held.stdout)
+        self.assertIn("repository fault", held.stdout)
+
+        # The same for a missing moderation file, which is read for each record.
+        self.tearDown()
+        self.setUp()
+        (self.root / "bans.json").unlink()
+        self.assertEqual(2, self.run_ingest(self.envelope()).returncode)
+        self.assertFalse((self.root / "results/raw").exists(), "nothing is kept from a held batch")
+
+        # An envelope-level fault of the contributor's own is still a refusal.
+        self.tearDown()
+        self.setUp()
+        refused = self.run_ingest({**self.envelope(), "clientId": "someone-else"})
+        self.assertEqual(1, refused.returncode, refused.stdout)
+
+    def testArch_ingest_workflow_holds_an_issue_open_on_a_repository_fault(self) -> None:
+        workflow = (ROOT / ".github/workflows/ingest.yml").read_text(encoding="utf-8")
+        loop = workflow[workflow.index("status=0"):workflow.index("done < .inbox/issues")]
+        held = loop[loop.index('elif [ "$status" -eq 1 ]'):]
+        self.assertIn("held-issues", held)
+        self.assertLess(held.index("held-issues"), held.index("continue"), "a held issue gets no comment and is not closed")
+        self.assertIn("exit 1", workflow[workflow.index("Publish durable receipts"):], "a held issue fails the run visibly")
+
+    def testRDA002_IntegrationNegative_a_completion_time_in_another_form_rejects_only_its_record(self) -> None:
+        envelope = self.envelope()
+        odd = self.envelope(battle_id="a290f1ee-6c54-4b01-90e6-d701748f0851")["results"][0]
+        odd["completedAt"] = "20260802T120000Z"
+        envelope["results"].append(odd)
+        outcomes = ingest(self.root, envelope, account="alice")
+        self.assertTrue(outcomes[0].accepted)
+        self.assertIsNone(outcomes[1].accepted)
+        self.assertIn("YYYY-MM-DD", outcomes[1].error)
 
     def testRDA002_IntegrationNegative_rejects_each_documented_structural_violation(self) -> None:
         invalid_records = []
@@ -436,6 +487,25 @@ class RumbleDataTests(unittest.TestCase):
         self.assertIn("${entriesPrefix}/bots/", script)
         self.assertIn("data-sort", page)
         self.assertIn("renderEntries", script)
+        self.assertNotIn("innerHTML", script, "catalog names are shown as text, never as HTML")
+
+    def testRDA004_IntegrationPositive_a_bot_detail_holds_every_game_type_it_is_ranked_in(self) -> None:
+        self.write("engine.json", {"schemaVersion": 1, "behaviorVersion": 1, "gameTypes": {
+            "1v1": {"rounds": 35, "battlefield": [800, 600], "participants": 2},
+            "melee": {"rounds": 35, "battlefield": [1000, 1000], "participants": 3},
+        }})
+        ingest(self.root, self.envelope(), account="alice")
+        aggregate(self.root)
+        for folder in ("leaderboard/bots", "site/data/bots"):
+            detail = json.loads((self.root / folder / "Alpha-1.0.json").read_text(encoding="utf-8"))
+            self.assertEqual(2, detail["schemaVersion"])
+            self.assertEqual(["1v1", "melee"], sorted(detail["gameTypes"]))
+            self.assertEqual(1, detail["gameTypes"]["1v1"]["entry"]["battles"], "the 1v1 result is not overwritten by melee")
+            self.assertEqual(0, detail["gameTypes"]["melee"]["entry"]["battles"])
+
+    def testArch_result_form_warns_never_to_paste_a_secret(self) -> None:
+        form = (ROOT / ".github/ISSUE_TEMPLATE/result-submission.yml").read_text(encoding="utf-8")
+        self.assertIn("Never paste a GitHub token, a sign-in code, the `signin.bin` file or any other secret here.", form)
 
     def testRDA006_IntegrationPositive_aps_weights_each_distinct_pairing_equally(self) -> None:
         catalog = json.loads((self.root / "catalog.json").read_text(encoding="utf-8"))["bots"]

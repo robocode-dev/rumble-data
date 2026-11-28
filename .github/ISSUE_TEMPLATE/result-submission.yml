@@ -5,7 +5,10 @@ labels: [result-submission]
 body:
   - type: markdown
     attributes:
-      value: Paste exactly one fenced JSON batch envelope below. Your account and client ID must first be registered under `clients/`.
+      value: |
+        Paste exactly one fenced JSON batch envelope below. Your account and client ID must first be registered under `clients/`.
+
+        Never paste a GitHub token, a sign-in code, the `signin.bin` file or any other secret here.
   - type: textarea
     id: envelope
     attributes:

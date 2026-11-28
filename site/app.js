@@ -22,8 +22,19 @@ function dataPrefix() {
 function renderEntries() {
   body.replaceChildren();
   [...entries].sort((first, second) => descending ? second[sortField] - first[sortField] : first[sortField] - second[sortField]).forEach((entry, index) => {
+    // Names come from the bot catalog, so every cell is set as text, never as HTML.
     const row = document.createElement('tr');
-    row.innerHTML = `<td>${index + 1}</td><td><a href="${entriesPrefix}/bots/${encodeURIComponent(entry.name)}-${encodeURIComponent(entry.version)}.json">${entry.bot}</a></td><td>${entry.aps.toFixed(2)}</td><td>${entry.battles}</td><td>${entry.pairings}</td>`;
+    const cell = text => {
+      const td = document.createElement('td');
+      td.textContent = text;
+      return td;
+    };
+    const link = document.createElement('a');
+    link.href = `${entriesPrefix}/bots/${encodeURIComponent(entry.name)}-${encodeURIComponent(entry.version)}.json`;
+    link.textContent = entry.bot;
+    const botCell = document.createElement('td');
+    botCell.append(link);
+    row.append(cell(String(index + 1)), botCell, cell(entry.aps.toFixed(2)), cell(String(entry.battles)), cell(String(entry.pairings)));
     body.append(row);
   });
 }

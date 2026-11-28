@@ -12,6 +12,9 @@ from typing import Any
 from common import content_hash, plays_game_type, read_json, repository_files, team_size, write_json
 
 TARGET_SAMPLES_PER_PAIRING = 6
+# Version 2 holds one entry per game type the bot is ranked in; version 1 held a single game type, and the month
+# snapshots taken before the change keep that form.
+BOT_DETAIL_SCHEMA_VERSION = 2
 
 
 def registered_clients(root: Path) -> dict[str, set[str]]:
@@ -134,6 +137,8 @@ def aggregate(root: Path) -> None:
         if directory.exists():
             for path in directory.glob("*.json"):
                 path.unlink()
+    # A bot ranked in several game types has one detail file holding its entry in each of them.
+    details: dict[tuple[str, str], dict[str, Any]] = {}
     for game_type in sorted(engine["gameTypes"]):
         leaderboard, pairings, needed = aggregate_game_type(records, catalog, game_type, behavior_version)
         write_json(root / "leaderboard" / f"{game_type}.json", leaderboard)
@@ -141,8 +146,13 @@ def aggregate(root: Path) -> None:
         write_json(root / "matchmaking" / f"matches_needed-{game_type}.json", needed)
         write_json(root / "site" / "data" / "leaderboard" / f"{game_type}.json", leaderboard)
         for entry in leaderboard["entries"]:
-            write_json(root / "leaderboard" / "bots" / f"{entry['name']}-{entry['version']}.json", {"schemaVersion": 1, "projectionId": leaderboard["projectionId"], "gameType": game_type, "entry": entry})
-            write_json(root / "site" / "data" / "bots" / f"{entry['name']}-{entry['version']}.json", {"schemaVersion": 1, "projectionId": leaderboard["projectionId"], "gameType": game_type, "entry": entry})
+            detail = details.setdefault((entry["name"], entry["version"]), {
+                "schemaVersion": BOT_DETAIL_SCHEMA_VERSION, "bot": entry["bot"], "name": entry["name"], "version": entry["version"], "gameTypes": {},
+            })
+            detail["gameTypes"][game_type] = {"projectionId": leaderboard["projectionId"], "entry": entry}
+    for (name, version), detail in details.items():
+        write_json(root / "leaderboard" / "bots" / f"{name}-{version}.json", detail)
+        write_json(root / "site" / "data" / "bots" / f"{name}-{version}.json", detail)
     client_totals: dict[str, int] = defaultdict(int)
     for record in records:
         client_id = record_client_id(record)

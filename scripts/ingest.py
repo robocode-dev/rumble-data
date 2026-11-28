@@ -7,7 +7,12 @@ import argparse
 from pathlib import Path
 
 from common import content_hash, read_json, write_json
-from validate import SCHEMA_VERSION, AcceptedResult, ValidationError, ValidationOutcome, validate_envelope
+from validate import SCHEMA_VERSION, AcceptedResult, RepositoryError, ValidationError, ValidationOutcome, validate_envelope
+
+# Exit codes the ingest workflow reads: a refusal is the contributor's to fix, while a repository fault is ours, so the
+# submission is held open and read again on a later run instead of being refused.
+REFUSED = 1
+REPOSITORY_FAULT = 2
 
 
 def raw_path(root: Path, completed_at: str, digest: str) -> Path:
@@ -106,17 +111,28 @@ def ingest(root: Path, envelope: object, *, account: str) -> list[ValidationOutc
 
 
 def main() -> int:
-    """Run result ingestion from the command line."""
+    """Run result ingestion from the command line: 0 for receipts, 1 for a refused batch, 2 for a repository fault."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--account", required=True)
     parser.add_argument("--input", type=Path, required=True)
     arguments = parser.parse_args()
     try:
-        outcomes = ingest(arguments.root.resolve(), read_json(arguments.input), account=arguments.account)
-    except (OSError, ValueError, ValidationError) as error:
+        envelope = read_json(arguments.input)
+    except (OSError, ValueError) as error:
         print(f"ingestion failed: {error}")
-        return 1
+        return REFUSED
+    try:
+        outcomes = ingest(arguments.root.resolve(), envelope, account=arguments.account)
+    except RepositoryError as error:
+        print(f"repository fault, the batch is held: {error}")
+        return REPOSITORY_FAULT
+    except ValidationError as error:
+        print(f"ingestion failed: {error}")
+        return REFUSED
+    except Exception as error:  # noqa: BLE001 - anything unforeseen is ours to repair, never the contributor's refusal
+        print(f"repository fault, the batch is held: {type(error).__name__}: {error}")
+        return REPOSITORY_FAULT
     print("\n".join(format_outcome(outcome) for outcome in outcomes))
     return 0
 

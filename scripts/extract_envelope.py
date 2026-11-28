@@ -29,8 +29,14 @@ def main() -> int:
     parser.add_argument("--output", type=Path, required=True)
     arguments = parser.parse_args()
     try:
-        value = extract(arguments.body.read_text(encoding="utf-8"))
-    except (OSError, ValueError, json.JSONDecodeError) as error:
+        body = arguments.body.read_text(encoding="utf-8")
+    except OSError as error:
+        # The runner could not read what it staged; that is not the contributor's fault.
+        print(f"could not read the staged issue body: {error}")
+        return 2
+    try:
+        value = extract(body)
+    except (ValueError, json.JSONDecodeError) as error:
         print(f"envelope extraction failed: {error}")
         return 1
     arguments.output.write_text(json.dumps(value) + "\n", encoding="utf-8")

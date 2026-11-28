@@ -29,11 +29,20 @@ SCORE_FIELDS = (
     "thirdPlaces",
 )
 PLACE_FIELDS = ("firstPlaces", "secondPlaces", "thirdPlaces")
+COMPLETED_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 CLIENT_IMAGE = re.compile(r"ghcr\.io/[a-z0-9._/-]+@sha256:[0-9a-f]{64}")
 
 
 class ValidationError(ValueError):
     """A submission error that is safe to show to its contributor."""
+
+
+class RepositoryError(ValidationError):
+    """A fault in this repository's own inputs, such as an invalid catalog or engine pin.
+
+    It is never the contributor's fault, so it never rejects a batch or a record: the submission is held and read again
+    once the repository is repaired.
+    """
 
 
 @dataclass(frozen=True)
@@ -60,6 +69,20 @@ def require(condition: bool, message: str) -> None:
         raise ValidationError(message)
 
 
+def require_repository(condition: bool, message: str) -> None:
+    """Raise a repository fault when one of this repository's own inputs is invalid."""
+    if not condition:
+        raise RepositoryError(message)
+
+
+def read_repository_json(path: Path) -> Any:
+    """Read one of this repository's own JSON inputs, reporting a missing or unreadable file as a repository fault."""
+    try:
+        return read_json(path)
+    except (OSError, ValueError) as error:
+        raise RepositoryError(f"{path.name} could not be read: {error}") from error
+
+
 def require_string(value: Any, message: str) -> str:
     """Require a non-empty string value."""
     require(isinstance(value, str) and value, message)
@@ -76,30 +99,30 @@ def registered_client_ids(root: Path, account: str) -> set[str]:
     """Return registered client IDs for one forge account."""
     registration = root / "clients" / f"{account}.json"
     require(registration.is_file(), f"account `{account}` is not registered")
-    data = read_json(registration)
-    require(data.get("account") == account, f"registration for `{account}` has an invalid account field")
+    data = read_repository_json(registration)
+    require_repository(isinstance(data, dict) and data.get("account") == account, f"registration for `{account}` has an invalid account field")
     client_ids = data.get("clientIds")
-    require(isinstance(client_ids, list) and all(isinstance(item, str) and item for item in client_ids), "registration has invalid clientIds")
+    require_repository(isinstance(client_ids, list) and all(isinstance(item, str) and item for item in client_ids), f"registration for `{account}` has invalid clientIds")
     return set(client_ids)
 
 
 def active_bots(root: Path) -> dict[tuple[str, str], dict[str, Any]]:
     """Return the active catalog entries indexed by immutable bot identity."""
-    catalog = read_json(root / "catalog.json")
-    require(catalog.get("schemaVersion") == SCHEMA_VERSION, "catalog.json is invalid")
+    catalog = read_repository_json(root / "catalog.json")
+    require_repository(isinstance(catalog, dict) and catalog.get("schemaVersion") == SCHEMA_VERSION, "catalog.json is invalid")
     try:
         bots = normalized_catalog_bots(catalog.get("bots"))
     except ValueError as error:
-        raise ValidationError(f"catalog.json is invalid: {error}") from error
+        raise RepositoryError(f"catalog.json is invalid: {error}") from error
     return {(str(bot.get("name")), str(bot.get("version"))): bot for bot in bots if bot.get("status") == "active"}
 
 
 def engine_pin(root: Path) -> dict[str, Any]:
     """Return the engine pin after validating its additive client image guidance."""
-    engine = read_json(root / "engine.json")
-    require(engine.get("schemaVersion") == SCHEMA_VERSION, "engine.json has an unsupported schemaVersion")
+    engine = read_repository_json(root / "engine.json")
+    require_repository(isinstance(engine, dict) and engine.get("schemaVersion") == SCHEMA_VERSION, "engine.json has an unsupported schemaVersion")
     client_image = engine.get("clientImage")
-    require(client_image is None or (isinstance(client_image, str) and CLIENT_IMAGE.fullmatch(client_image) is not None),
+    require_repository(client_image is None or (isinstance(client_image, str) and CLIENT_IMAGE.fullmatch(client_image) is not None),
             "engine.json.clientImage must be an immutable GHCR SHA-256 reference")
     return engine
 
@@ -108,18 +131,24 @@ def game_settings(root: Path, game_type: str) -> tuple[dict[str, Any], int]:
     """Return validated V1 settings and the number of bots represented by each result entry."""
     engine = engine_pin(root)
     games = engine.get("gameTypes")
-    require(isinstance(games, dict) and game_type in games, f"unsupported gameType `{game_type}`")
+    require_repository(isinstance(games, dict), "engine.json has no gameTypes")
+    require(game_type in games, f"unsupported gameType `{game_type}`")
     settings = games[game_type]
-    require(isinstance(settings, dict), f"engine.json has invalid settings for `{game_type}`")
+    require_repository(isinstance(settings, dict), f"engine.json has invalid settings for `{game_type}`")
     team_size = TEAM_SIZE.get(game_type)
-    require(team_size is not None, f"unsupported gameType `{game_type}`")
-    expanded_participants = require_int32(settings.get("participants"), f"engine.json has invalid participants for `{game_type}`", minimum=1)
-    require(expanded_participants % team_size == 0, f"engine.json has incompatible team size for `{game_type}`")
-    require_int32(settings.get("rounds"), f"engine.json has invalid rounds for `{game_type}`", minimum=1)
+    require_repository(team_size is not None, f"engine.json names a game type this repository cannot rank: `{game_type}`")
+
+    def setting(value: Any, message: str) -> int:
+        require_repository(type(value) is int and 1 <= value <= INT32_MAX, message)
+        return value
+
+    expanded_participants = setting(settings.get("participants"), f"engine.json has invalid participants for `{game_type}`")
+    require_repository(expanded_participants % team_size == 0, f"engine.json has incompatible team size for `{game_type}`")
+    setting(settings.get("rounds"), f"engine.json has invalid rounds for `{game_type}`")
     battlefield = settings.get("battlefield")
-    require(isinstance(battlefield, list) and len(battlefield) == 2, f"engine.json has invalid battlefield for `{game_type}`")
-    require_int32(battlefield[0], f"engine.json has invalid battlefield for `{game_type}`", minimum=1)
-    require_int32(battlefield[1], f"engine.json has invalid battlefield for `{game_type}`", minimum=1)
+    require_repository(isinstance(battlefield, list) and len(battlefield) == 2, f"engine.json has invalid battlefield for `{game_type}`")
+    setting(battlefield[0], f"engine.json has invalid battlefield for `{game_type}`")
+    setting(battlefield[1], f"engine.json has invalid battlefield for `{game_type}`")
     return settings, team_size
 
 
@@ -146,6 +175,8 @@ def validate_result(root: Path, record: Any, *, account: str, client_ids: set[st
         datetime.fromisoformat(str(record["completedAt"]).replace("Z", "+00:00"))
     except ValueError as error:
         raise ValidationError("completedAt must be an ISO-8601 timestamp") from error
+    # The stored fact's folder is named by this date, so the extended form is required.
+    require(COMPLETED_DATE.fullmatch(str(record["completedAt"])[:10]) is not None, "completedAt must start with a YYYY-MM-DD date")
 
     client = record["client"]
     require(isinstance(client, dict), "client must be an object")
@@ -200,7 +231,8 @@ def validate_result(root: Path, record: Any, *, account: str, client_ids: set[st
         total = sum(participant[field] for participant in participants)
         require(total <= completed_rounds, f"{field} total exceeds completed rounds")
 
-    banned = read_json(root / "bans.json")
+    banned = read_repository_json(root / "bans.json")
+    require_repository(isinstance(banned, dict), "bans.json is invalid")
     require(account not in set(banned.get("bannedAccounts", [])), f"account `{account}` is banned")
     disqualified = {(str(item.get("name")), str(item.get("version"))) for item in banned.get("disqualifiedBots", [])}
     require(not identities.intersection(disqualified), "result contains a disqualified bot")
@@ -226,6 +258,8 @@ def validate_envelope(root: Path, envelope: Any, *, account: str) -> list[Valida
         try:
             accepted = validate_result(root, record, account=account, client_ids=client_ids, known_bots=known_bots, envelope_client_id=client_id, envelope_client_version=client_version)
             outcomes.append(ValidationOutcome(index=index, battle_id=battle_id, accepted=accepted))
+        except RepositoryError:
+            raise
         except ValidationError as error:
             outcomes.append(ValidationOutcome(index=index, battle_id=battle_id, error=str(error)))
     return outcomes
@@ -240,6 +274,9 @@ def main() -> int:
     arguments = parser.parse_args()
     try:
         outcomes = validate_envelope(arguments.root.resolve(), read_json(arguments.input), account=arguments.account)
+    except RepositoryError as error:
+        print(f"repository fault, nothing was judged: {error}")
+        return 2
     except (OSError, ValueError, ValidationError) as error:
         print(f"validation failed: {error}")
         return 1

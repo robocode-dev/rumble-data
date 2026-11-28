@@ -1,16 +1,22 @@
 {
-  "entry": {
-    "aps": 98.4856,
-    "battles": 22,
-    "bot": "MizumoriBot 0.6.0-rc1",
-    "epoch": 1,
-    "name": "MizumoriBot",
-    "owner": "saka2279",
-    "pairings": 9,
-    "platform": "Python",
-    "version": "0.6.0-rc1"
+  "bot": "MizumoriBot 0.6.0-rc1",
+  "gameTypes": {
+    "1v1": {
+      "entry": {
+        "aps": 98.4856,
+        "battles": 22,
+        "bot": "MizumoriBot 0.6.0-rc1",
+        "epoch": 1,
+        "name": "MizumoriBot",
+        "owner": "saka2279",
+        "pairings": 9,
+        "platform": "Python",
+        "version": "0.6.0-rc1"
+      },
+      "projectionId": "203ba85f6e5109af309e99c3f29026b738b28f7be714ad78edede5ee8636e6d1"
+    }
   },
-  "gameType": "1v1",
-  "projectionId": "203ba85f6e5109af309e99c3f29026b738b28f7be714ad78edede5ee8636e6d1",
-  "schemaVersion": 1
+  "name": "MizumoriBot",
+  "schemaVersion": 2,
+  "version": "0.6.0-rc1"
 }

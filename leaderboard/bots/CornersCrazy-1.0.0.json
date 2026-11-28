@@ -1,16 +1,22 @@
 {
-  "entry": {
-    "aps": 16.6781,
-    "battles": 4,
-    "bot": "CornersCrazy 1.0.0",
-    "epoch": 1,
-    "name": "CornersCrazy",
-    "owner": "flemming-n-larsen",
-    "pairings": 1,
-    "platform": "JVM",
-    "version": "1.0.0"
+  "bot": "CornersCrazy 1.0.0",
+  "gameTypes": {
+    "twinduel": {
+      "entry": {
+        "aps": 16.6781,
+        "battles": 4,
+        "bot": "CornersCrazy 1.0.0",
+        "epoch": 1,
+        "name": "CornersCrazy",
+        "owner": "flemming-n-larsen",
+        "pairings": 1,
+        "platform": "JVM",
+        "version": "1.0.0"
+      },
+      "projectionId": "3381f5186386eb9511fb4aaffbdd025cca5a60b8f64badd8da0391a5e8d42ead"
+    }
   },
-  "gameType": "twinduel",
-  "projectionId": "3381f5186386eb9511fb4aaffbdd025cca5a60b8f64badd8da0391a5e8d42ead",
-  "schemaVersion": 1
+  "name": "CornersCrazy",
+  "schemaVersion": 2,
+  "version": "1.0.0"
 }
