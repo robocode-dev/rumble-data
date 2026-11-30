@@ -2,8 +2,9 @@ name: Ingest Rumble results
 
 on:
   issues:
-    # An issue opened from the form with its label also sends a labeled event, so opened alone starts nothing.
-    types: [labeled]
+    # The desktop program and `rumble contribute` open a result issue as the contributor, who cannot set a label, so an
+    # opened issue whose title starts with [result] is labelled here; the form's own label sends a labeled event.
+    types: [opened, labeled]
   schedule:
     - cron: '17,47 * * * *'
   workflow_dispatch:
@@ -19,7 +20,7 @@ concurrency:
 
 jobs:
   drain:
-    if: github.event_name != 'issues' || github.event.label.name == 'result-submission'
+    if: github.event_name != 'issues' || github.event.label.name == 'result-submission' || (github.event.action == 'opened' && startsWith(github.event.issue.title, '[result]'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -28,14 +29,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Label an opened submission the author could not label
+        if: github.event.action == 'opened'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: gh issue edit "$NUMBER" --repo "$GITHUB_REPOSITORY" --add-label result-submission
       - name: Snapshot completed UTC months before accepting results
         run: python scripts/publication.py --root . --rollover-only
       - name: Stage labelled issue inbox
         env:
           GH_TOKEN: ${{ github.token }}
+          EVENT_ISSUE: ${{ github.event.issue.number }}
         run: |
           mkdir -p .inbox
           gh api --paginate "repos/$GITHUB_REPOSITORY/issues?labels=result-submission&state=open&per_page=100" --jq '.[] | select(.pull_request == null) | {number,user,body} | @base64' > .inbox/issues
+          # The label list can lag right after the label is added, so always include the issue that triggered this run.
+          if [ -n "$EVENT_ISSUE" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/issues/$EVENT_ISSUE" --jq 'select(.pull_request == null and .state == "open") | {number,user,body} | @base64' >> .inbox/issues
+            sort -u .inbox/issues -o .inbox/issues
+          fi
           while read -r encoded; do
             [ -z "$encoded" ] && continue
             printf '%s' "$encoded" | base64 --decode > .inbox/issue.json

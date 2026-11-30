@@ -1,14 +1,6 @@
 {
   "gameType": "twinduel",
-  "pairings": [
-    {
-      "battles": 4,
-      "bots": [
-        "CornersCrazy 1.0.0",
-        "RetconTwins 0.2.0"
-      ]
-    }
-  ],
-  "projectionId": "3381f5186386eb9511fb4aaffbdd025cca5a60b8f64badd8da0391a5e8d42ead",
+  "pairings": [],
+  "projectionId": "0db36ca08d4c10cfb5f57dfd7535d1fd2bc42f4c5d5acbbb4269b6bc4969a9d4",
   "schemaVersion": 1
 }

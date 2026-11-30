@@ -3,31 +3,31 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 2.5917,
-        "battles": 9,
-        "bot": "Walls 1.0.0",
-        "epoch": 1,
-        "name": "Walls",
-        "owner": "flemming-n-larsen",
-        "pairings": 2,
-        "platform": "JVM",
-        "version": "1.0.0"
-      },
-      "projectionId": "203ba85f6e5109af309e99c3f29026b738b28f7be714ad78edede5ee8636e6d1"
-    },
-    "melee": {
-      "entry": {
         "aps": 0.0,
         "battles": 0,
         "bot": "Walls 1.0.0",
-        "epoch": 1,
+        "epoch": 2,
         "name": "Walls",
         "owner": "flemming-n-larsen",
         "pairings": 0,
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "95e02131fb20369d5c322c3a4abc42a4cd65b11772b833e035514e1bafa97273"
+      "projectionId": "bb03597f5d5ceb9dfeb5478d4c1996f455639679da06c95982907f7ba79cad8f"
+    },
+    "melee": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "Walls 1.0.0",
+        "epoch": 2,
+        "name": "Walls",
+        "owner": "flemming-n-larsen",
+        "pairings": 0,
+        "platform": "JVM",
+        "version": "1.0.0"
+      },
+      "projectionId": "473a8e556ec64013c0387b06ceb1513304046f04da880260cb3817a3d6e7d581"
     }
   },
   "name": "Walls",

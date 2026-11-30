@@ -14,16 +14,16 @@
         "Corners 1.0.0",
         "Fire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Corners 1.0.0",
         "MizumoriBot 0.6.0-rc1"
       ],
-      "have": 2,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -36,10 +36,18 @@
     {
       "bots": [
         "Corners 1.0.0",
+        "Retcon 0.2.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "Corners 1.0.0",
         "SpinBot 1.0.0"
       ],
-      "have": 2,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -70,16 +78,16 @@
         "Crazy 1.0.0",
         "Fire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Crazy 1.0.0",
         "MizumoriBot 0.6.0-rc1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -94,8 +102,8 @@
         "Crazy 1.0.0",
         "Retcon 0.2.0"
       ],
-      "have": 5,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -134,13 +142,21 @@
         "Fire 1.0.0",
         "MizumoriBot 0.6.0-rc1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Fire 1.0.0",
         "RamFire 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "Fire 1.0.0",
+        "Retcon 0.2.0"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -182,56 +198,56 @@
         "MizumoriBot 0.6.0-rc1",
         "RamFire 1.0.0"
       ],
-      "have": 5,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "MizumoriBot 0.6.0-rc1",
         "Retcon 0.2.0"
       ],
-      "have": 2,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "MizumoriBot 0.6.0-rc1",
         "SpinBot 1.0.0"
       ],
-      "have": 2,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "MizumoriBot 0.6.0-rc1",
         "Target 1.0.0"
       ],
-      "have": 2,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "MizumoriBot 0.6.0-rc1",
         "TrackFire 1.0.0"
       ],
-      "have": 5,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "MizumoriBot 0.6.0-rc1",
         "Walls 1.0.0"
       ],
-      "have": 2,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "RamFire 1.0.0",
         "Retcon 0.2.0"
       ],
-      "have": 5,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -268,18 +284,34 @@
     {
       "bots": [
         "Retcon 0.2.0",
+        "SpinBot 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "Retcon 0.2.0",
         "Target 1.0.0"
       ],
-      "have": 3,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Retcon 0.2.0",
         "TrackFire 1.0.0"
       ],
-      "have": 5,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "Retcon 0.2.0",
+        "Walls 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -330,7 +362,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "203ba85f6e5109af309e99c3f29026b738b28f7be714ad78edede5ee8636e6d1",
+  "projectionId": "bb03597f5d5ceb9dfeb5478d4c1996f455639679da06c95982907f7ba79cad8f",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

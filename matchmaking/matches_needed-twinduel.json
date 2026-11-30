@@ -6,11 +6,11 @@
         "CornersCrazy 1.0.0",
         "RetconTwins 0.2.0"
       ],
-      "have": 4,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     }
   ],
-  "projectionId": "3381f5186386eb9511fb4aaffbdd025cca5a60b8f64badd8da0391a5e8d42ead",
+  "projectionId": "0db36ca08d4c10cfb5f57dfd7535d1fd2bc42f4c5d5acbbb4269b6bc4969a9d4",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pin engine behavior version 2, the version of Tank Royale 1.4.0, the desktop program's Rumble menu and rumble-client 0.5.0. The team survival scoring changed with it, so the live rankings start a new period from zero; results of version 1 stay in the data and in the September and October month snapshots.
+- Label a result issue whose title starts with `[result]` when it is opened, because the desktop program and `rumble contribute` open it as the contributor, who cannot set a label. Before, such results were never read.
 - Hold a result batch open instead of rejecting it when the fault is in the Rumble's own data, such as an invalid catalog or a missing moderation file: rejecting a whole batch stops the contributor's program from sending, so only a fault in the batch itself does that now. The run fails visibly and the batch is read again once the data is repaired.
 - Reject only the one result whose completion time does not start with a `YYYY-MM-DD` date, instead of the whole batch.
 - Keep each game type in a bot's own ranking file: a bot ranked in several game types showed only the last one.

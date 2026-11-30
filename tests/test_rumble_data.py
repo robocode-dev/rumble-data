@@ -185,6 +185,14 @@ class RumbleDataTests(unittest.TestCase):
         self.assertLess(held.index("held-issues"), held.index("continue"), "a held issue gets no comment and is not closed")
         self.assertIn("exit 1", workflow[workflow.index("Publish durable receipts"):], "a held issue fails the run visibly")
 
+    def testArch_ingest_workflow_labels_a_result_issue_the_contributor_could_not_label(self) -> None:
+        # The programs open the issue as the contributor, who cannot set a label; without this step no result is read.
+        workflow = (ROOT / ".github/workflows/ingest.yml").read_text(encoding="utf-8")
+        self.assertIn("types: [opened, labeled]", workflow)
+        self.assertIn("startsWith(github.event.issue.title, '[result]')", workflow)
+        self.assertIn("--add-label result-submission", workflow)
+        self.assertLess(workflow.index("--add-label result-submission"), workflow.index("Stage labelled issue inbox"))
+
     def testRDA002_IntegrationNegative_a_completion_time_in_another_form_rejects_only_its_record(self) -> None:
         envelope = self.envelope()
         odd = self.envelope(battle_id="a290f1ee-6c54-4b01-90e6-d701748f0851")["results"][0]
