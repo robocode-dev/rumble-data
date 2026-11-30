@@ -30,8 +30,8 @@
         "Corners 1.0.0",
         "RamFire 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -362,7 +362,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "bb03597f5d5ceb9dfeb5478d4c1996f455639679da06c95982907f7ba79cad8f",
+  "projectionId": "bd140d383f7f45dd31d1b79e18662da9cdfaf831f0efbcf4bef599ceb9c540d3",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

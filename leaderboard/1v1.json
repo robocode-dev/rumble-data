@@ -2,13 +2,24 @@
   "behaviorVersion": 2,
   "entries": [
     {
-      "aps": 0.0,
-      "battles": 0,
+      "aps": 78.0826,
+      "battles": 1,
+      "bot": "RamFire 1.0.0",
+      "epoch": 2,
+      "name": "RamFire",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 21.9174,
+      "battles": 1,
       "bot": "Corners 1.0.0",
       "epoch": 2,
       "name": "Corners",
       "owner": "flemming-n-larsen",
-      "pairings": 0,
+      "pairings": 1,
       "platform": "JVM",
       "version": "1.0.0"
     },
@@ -44,17 +55,6 @@
       "pairings": 0,
       "platform": "Python",
       "version": "0.6.0-rc1"
-    },
-    {
-      "aps": 0.0,
-      "battles": 0,
-      "bot": "RamFire 1.0.0",
-      "epoch": 2,
-      "name": "RamFire",
-      "owner": "flemming-n-larsen",
-      "pairings": 0,
-      "platform": "JVM",
-      "version": "1.0.0"
     },
     {
       "aps": 0.0,
@@ -113,6 +113,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "bb03597f5d5ceb9dfeb5478d4c1996f455639679da06c95982907f7ba79cad8f",
+  "projectionId": "bd140d383f7f45dd31d1b79e18662da9cdfaf831f0efbcf4bef599ceb9c540d3",
   "schemaVersion": 1
 }
