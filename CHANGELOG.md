@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Register a participant from an issue titled `[register]`, as the desktop program and `rumble register` do: a workflow adds the account's registration with a client ID and replies with it, and registering again returns the same ID. Before, the public Rumble registered only by a reviewed pull request, so a new participant could not register from the program.
 - Pin engine behavior version 2, the version of Tank Royale 1.4.0, the desktop program's Rumble menu and rumble-client 0.5.0. The team survival scoring changed with it, so the live rankings start a new period from zero; results of version 1 stay in the data and in the September and October month snapshots.
 - Label a result issue whose title starts with `[result]` when it is opened, because the desktop program and `rumble contribute` open it as the contributor, who cannot set a label. Before, such results were never read.
 - Hold a result batch open instead of rejecting it when the fault is in the Rumble's own data, such as an invalid catalog or a missing moderation file: rejecting a whole batch stops the contributor's program from sending, so only a fault in the batch itself does that now. The run fails visibly and the batch is read again once the data is repaired.

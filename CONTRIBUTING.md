@@ -4,7 +4,9 @@ Battle contributors should register once, then let the Rumble Client create and 
 
 ## Register a client
 
-Fork this repository and open a pull request that adds `clients/<your-github-account>.json`. When you open the pull request, use the [client registration description](https://github.com/robocode-dev/rumble-data/compare?expand=1&template=client-registration.md) (the same address with `?template=client-registration.md` added). GitHub offers no menu for choosing a template and otherwise fills in a long maintainer checklist that does not apply to a registration.
+The Tank Royale desktop program (Rumble, then GitHub account) and `rumble register` register you by themselves: they open an issue titled `[register]` as your signed-in account, a workflow adds `clients/<your-github-account>.json` with a client ID and replies with it, and registering again returns the same client ID. You can also open the [registration form](https://github.com/robocode-dev/rumble-data/issues/new?template=registration.yml) yourself.
+
+The Rumble Client container is registered by a pull request instead. Fork this repository and open a pull request that adds `clients/<your-github-account>.json`. When you open the pull request, use the [client registration description](https://github.com/robocode-dev/rumble-data/compare?expand=1&template=client-registration.md) (the same address with `?template=client-registration.md` added). GitHub offers no menu for choosing a template and otherwise fills in a long maintainer checklist that does not apply to a registration.
 
 ```json
 {
