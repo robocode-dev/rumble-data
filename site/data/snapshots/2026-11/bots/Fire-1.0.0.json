@@ -1,0 +1,36 @@
+{
+  "bot": "Fire 1.0.0",
+  "gameTypes": {
+    "1v1": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "Fire 1.0.0",
+        "epoch": 2,
+        "name": "Fire",
+        "owner": "flemming-n-larsen",
+        "pairings": 0,
+        "platform": "JVM",
+        "version": "1.0.0"
+      },
+      "projectionId": "bd140d383f7f45dd31d1b79e18662da9cdfaf831f0efbcf4bef599ceb9c540d3"
+    },
+    "melee": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "Fire 1.0.0",
+        "epoch": 2,
+        "name": "Fire",
+        "owner": "flemming-n-larsen",
+        "pairings": 0,
+        "platform": "JVM",
+        "version": "1.0.0"
+      },
+      "projectionId": "473a8e556ec64013c0387b06ceb1513304046f04da880260cb3817a3d6e7d581"
+    }
+  },
+  "name": "Fire",
+  "schemaVersion": 2,
+  "version": "1.0.0"
+}

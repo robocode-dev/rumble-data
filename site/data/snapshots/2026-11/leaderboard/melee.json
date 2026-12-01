@@ -1,0 +1,107 @@
+{
+  "behaviorVersion": 2,
+  "entries": [
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Corners 1.0.0",
+      "epoch": 2,
+      "name": "Corners",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Crazy 1.0.0",
+      "epoch": 2,
+      "name": "Crazy",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Fire 1.0.0",
+      "epoch": 2,
+      "name": "Fire",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "RamFire 1.0.0",
+      "epoch": 2,
+      "name": "RamFire",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Retcon 0.2.0",
+      "epoch": 2,
+      "name": "Retcon",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "0.2.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "SpinBot 1.0.0",
+      "epoch": 2,
+      "name": "SpinBot",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Target 1.0.0",
+      "epoch": 2,
+      "name": "Target",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "TrackFire 1.0.0",
+      "epoch": 2,
+      "name": "TrackFire",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Walls 1.0.0",
+      "epoch": 2,
+      "name": "Walls",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    }
+  ],
+  "gameType": "melee",
+  "projectionId": "473a8e556ec64013c0387b06ceb1513304046f04da880260cb3817a3d6e7d581",
+  "schemaVersion": 1
+}

@@ -1,0 +1,118 @@
+{
+  "behaviorVersion": 2,
+  "entries": [
+    {
+      "aps": 78.0826,
+      "battles": 1,
+      "bot": "RamFire 1.0.0",
+      "epoch": 2,
+      "name": "RamFire",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 21.9174,
+      "battles": 1,
+      "bot": "Corners 1.0.0",
+      "epoch": 2,
+      "name": "Corners",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Crazy 1.0.0",
+      "epoch": 2,
+      "name": "Crazy",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Fire 1.0.0",
+      "epoch": 2,
+      "name": "Fire",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "MizumoriBot 0.6.0-rc1",
+      "epoch": 2,
+      "name": "MizumoriBot",
+      "owner": "saka2279",
+      "pairings": 0,
+      "platform": "Python",
+      "version": "0.6.0-rc1"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Retcon 0.2.0",
+      "epoch": 2,
+      "name": "Retcon",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "0.2.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "SpinBot 1.0.0",
+      "epoch": 2,
+      "name": "SpinBot",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Target 1.0.0",
+      "epoch": 2,
+      "name": "Target",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "TrackFire 1.0.0",
+      "epoch": 2,
+      "name": "TrackFire",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Walls 1.0.0",
+      "epoch": 2,
+      "name": "Walls",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    }
+  ],
+  "gameType": "1v1",
+  "projectionId": "bd140d383f7f45dd31d1b79e18662da9cdfaf831f0efbcf4bef599ceb9c540d3",
+  "schemaVersion": 1
+}
