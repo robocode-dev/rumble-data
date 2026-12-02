@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "674f0dff-49c6-449a-b3e1-578c89ddbac2",
+  "client": {
+    "id": "flemming-rumble-01",
+    "version": "1.5.0"
+  },
+  "completedAt": "2026-12-02T16:19:44.106735600Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 2992,
+      "bulletKillBonus": 558,
+      "firstPlaces": 32,
+      "isTeam": false,
+      "lastSurvivorBonus": 320,
+      "name": "SpinBot",
+      "ramDamage": 17,
+      "ramKillBonus": 35,
+      "rank": 1,
+      "secondPlaces": 3,
+      "survival": 1600,
+      "thirdPlaces": 0,
+      "totalScore": 5523,
+      "version": "1.0.0"
+    },
+    {
+      "bulletDamage": 1500,
+      "bulletKillBonus": 73,
+      "firstPlaces": 3,
+      "isTeam": false,
+      "lastSurvivorBonus": 30,
+      "name": "TrackFire",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 32,
+      "survival": 150,
+      "thirdPlaces": 0,
+      "totalScore": 1754,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "c37638bfe9b9447da56cc5d711a76885d3b67ca3209cf396c053f87e8e0179ef",
+  "rounds": 35,
+  "submittedBy": "flemming-n-larsen"
+}

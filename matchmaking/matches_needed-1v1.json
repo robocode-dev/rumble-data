@@ -6,7 +6,7 @@
         "Corners 1.0.0",
         "Fire 1.0.0"
       ],
-      "have": 3,
+      "have": 4,
       "reason": "under-sampled"
     },
     {
@@ -14,7 +14,7 @@
         "Corners 1.0.0",
         "MizumoriBot 0.6.0-rc1"
       ],
-      "have": 4,
+      "have": 5,
       "reason": "under-sampled"
     },
     {
@@ -22,7 +22,7 @@
         "Corners 1.0.0",
         "RamFire 1.0.0"
       ],
-      "have": 2,
+      "have": 3,
       "reason": "under-sampled"
     },
     {
@@ -142,8 +142,8 @@
         "Fire 1.0.0",
         "RamFire 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -254,8 +254,8 @@
         "RamFire 1.0.0",
         "Target 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -278,8 +278,8 @@
         "Retcon 0.2.0",
         "SpinBot 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -302,24 +302,24 @@
         "Retcon 0.2.0",
         "Walls 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
         "SpinBot 1.0.0",
         "Target 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
         "SpinBot 1.0.0",
         "TrackFire 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -342,19 +342,19 @@
         "Target 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
         "TrackFire 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     }
   ],
-  "projectionId": "16658efd089a4a0419544e29b9317fffeb887b3db563f5285af01f53a8fd12d5",
+  "projectionId": "40547f7a08357cc821bfffbc078c500fbf4530218fa7c19a21ee087f11e7d824",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

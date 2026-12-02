@@ -3,8 +3,8 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 16.3144,
-        "battles": 22,
+        "aps": 16.2182,
+        "battles": 25,
         "bot": "Corners 1.0.0",
         "epoch": 2,
         "name": "Corners",
@@ -13,7 +13,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "16658efd089a4a0419544e29b9317fffeb887b3db563f5285af01f53a8fd12d5"
+      "projectionId": "40547f7a08357cc821bfffbc078c500fbf4530218fa7c19a21ee087f11e7d824"
     },
     "melee": {
       "entry": {

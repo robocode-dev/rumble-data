@@ -9,21 +9,21 @@
       ]
     },
     {
-      "battles": 3,
+      "battles": 4,
       "bots": [
         "Corners 1.0.0",
         "Fire 1.0.0"
       ]
     },
     {
-      "battles": 4,
+      "battles": 5,
       "bots": [
         "Corners 1.0.0",
         "MizumoriBot 0.6.0-rc1"
       ]
     },
     {
-      "battles": 2,
+      "battles": 3,
       "bots": [
         "Corners 1.0.0",
         "RamFire 1.0.0"
@@ -42,8 +42,64 @@
         "Corners 1.0.0",
         "SpinBot 1.0.0"
       ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Fire 1.0.0",
+        "RamFire 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "RamFire 1.0.0",
+        "Target 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Retcon 0.2.0",
+        "SpinBot 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Retcon 0.2.0",
+        "Walls 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "SpinBot 1.0.0",
+        "Target 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "SpinBot 1.0.0",
+        "TrackFire 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Target 1.0.0",
+        "Walls 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "TrackFire 1.0.0",
+        "Walls 1.0.0"
+      ]
     }
   ],
-  "projectionId": "16658efd089a4a0419544e29b9317fffeb887b3db563f5285af01f53a8fd12d5",
+  "projectionId": "40547f7a08357cc821bfffbc078c500fbf4530218fa7c19a21ee087f11e7d824",
   "schemaVersion": 1
 }

@@ -3,17 +3,17 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 56.5808,
-        "battles": 3,
+        "aps": 43.0565,
+        "battles": 5,
         "bot": "Fire 1.0.0",
         "epoch": 2,
         "name": "Fire",
         "owner": "flemming-n-larsen",
-        "pairings": 1,
+        "pairings": 2,
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "16658efd089a4a0419544e29b9317fffeb887b3db563f5285af01f53a8fd12d5"
+      "projectionId": "40547f7a08357cc821bfffbc078c500fbf4530218fa7c19a21ee087f11e7d824"
     },
     "melee": {
       "entry": {
