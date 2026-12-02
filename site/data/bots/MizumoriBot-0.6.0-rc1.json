@@ -3,8 +3,8 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 97.5445,
-        "battles": 5,
+        "aps": 97.5757,
+        "battles": 7,
         "bot": "MizumoriBot 0.6.0-rc1",
         "epoch": 2,
         "name": "MizumoriBot",
@@ -13,7 +13,7 @@
         "platform": "Python",
         "version": "0.6.0-rc1"
       },
-      "projectionId": "7598fc19832a87fd82c1ce3a79aa8246bc43c549f26cc402bb7a8c562d6e7e14"
+      "projectionId": "0c5f06a4d224b1fed627eda2822b87a677968a4288fb07956000caa06553e14a"
     }
   },
   "name": "MizumoriBot",
