@@ -46,8 +46,43 @@
     {
       "battles": 1,
       "bots": [
+        "Crazy 1.0.0",
+        "RamFire 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
         "Fire 1.0.0",
         "RamFire 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Fire 1.0.0",
+        "SpinBot 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Fire 1.0.0",
+        "Target 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Fire 1.0.0",
+        "Walls 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "RamFire 1.0.0",
+        "SpinBot 1.0.0"
       ]
     },
     {
@@ -60,8 +95,29 @@
     {
       "battles": 1,
       "bots": [
+        "RamFire 1.0.0",
+        "TrackFire 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
         "Retcon 0.2.0",
         "SpinBot 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Retcon 0.2.0",
+        "Target 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Retcon 0.2.0",
+        "TrackFire 1.0.0"
       ]
     },
     {
@@ -88,6 +144,20 @@
     {
       "battles": 1,
       "bots": [
+        "SpinBot 1.0.0",
+        "Walls 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Target 1.0.0",
+        "TrackFire 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
         "Target 1.0.0",
         "Walls 1.0.0"
       ]
@@ -100,6 +170,6 @@
       ]
     }
   ],
-  "projectionId": "40547f7a08357cc821bfffbc078c500fbf4530218fa7c19a21ee087f11e7d824",
+  "projectionId": "7598fc19832a87fd82c1ce3a79aa8246bc43c549f26cc402bb7a8c562d6e7e14",
   "schemaVersion": 1
 }

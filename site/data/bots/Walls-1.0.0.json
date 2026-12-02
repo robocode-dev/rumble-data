@@ -3,17 +3,17 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 59.2924,
-        "battles": 3,
+        "aps": 65.5788,
+        "battles": 5,
         "bot": "Walls 1.0.0",
         "epoch": 2,
         "name": "Walls",
         "owner": "flemming-n-larsen",
-        "pairings": 3,
+        "pairings": 5,
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "40547f7a08357cc821bfffbc078c500fbf4530218fa7c19a21ee087f11e7d824"
+      "projectionId": "7598fc19832a87fd82c1ce3a79aa8246bc43c549f26cc402bb7a8c562d6e7e14"
     },
     "melee": {
       "entry": {
