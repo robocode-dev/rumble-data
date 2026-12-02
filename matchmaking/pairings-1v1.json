@@ -9,35 +9,35 @@
       ]
     },
     {
-      "battles": 18,
+      "battles": 25,
       "bots": [
         "Corners 1.0.0",
         "Fire 1.0.0"
       ]
     },
     {
-      "battles": 11,
+      "battles": 12,
       "bots": [
         "Corners 1.0.0",
         "MizumoriBot 0.6.0-rc1"
       ]
     },
     {
-      "battles": 16,
+      "battles": 17,
       "bots": [
         "Corners 1.0.0",
         "RamFire 1.0.0"
       ]
     },
     {
-      "battles": 15,
+      "battles": 19,
       "bots": [
         "Corners 1.0.0",
         "Retcon 0.2.0"
       ]
     },
     {
-      "battles": 16,
+      "battles": 23,
       "bots": [
         "Corners 1.0.0",
         "SpinBot 1.0.0"
@@ -226,6 +226,6 @@
       ]
     }
   ],
-  "projectionId": "ae9b8f127eaf8b1a1b2d16e75431a0336f3bcd1c7e6f26ecaa385f36640fcf0a",
+  "projectionId": "c9921146604421bd95bcea2ba3e918e9875daeacf7fd4edb9a72e4b2b8c68cc6",
   "schemaVersion": 1
 }
