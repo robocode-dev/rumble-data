@@ -3,17 +3,17 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 55.2391,
-        "battles": 10,
+        "aps": 56.2223,
+        "battles": 14,
         "bot": "Crazy 1.0.0",
         "epoch": 2,
         "name": "Crazy",
         "owner": "flemming-n-larsen",
-        "pairings": 2,
+        "pairings": 6,
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "359634f499622980c2bf7a24f8ac88969cb40d433d2d57b981cb3393390b5e35"
+      "projectionId": "ae9b8f127eaf8b1a1b2d16e75431a0336f3bcd1c7e6f26ecaa385f36640fcf0a"
     },
     "melee": {
       "entry": {

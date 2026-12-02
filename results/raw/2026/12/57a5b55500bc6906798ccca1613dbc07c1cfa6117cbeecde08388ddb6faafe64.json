@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "96c9020e-9ede-4d04-abef-f08fc19efb14",
+  "client": {
+    "id": "flemming-rumble-01",
+    "version": "1.5.0"
+  },
+  "completedAt": "2026-12-02T16:48:46.842766700Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 1557,
+      "bulletKillBonus": 302,
+      "firstPlaces": 34,
+      "isTeam": false,
+      "lastSurvivorBonus": 340,
+      "name": "MizumoriBot",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 1,
+      "secondPlaces": 1,
+      "survival": 1700,
+      "thirdPlaces": 0,
+      "totalScore": 3900,
+      "version": "0.6.0-rc1"
+    },
+    {
+      "bulletDamage": 262,
+      "bulletKillBonus": 10,
+      "firstPlaces": 1,
+      "isTeam": false,
+      "lastSurvivorBonus": 10,
+      "name": "Retcon",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 34,
+      "survival": 50,
+      "thirdPlaces": 0,
+      "totalScore": 333,
+      "version": "0.2.0"
+    }
+  ],
+  "payloadHash": "db2f80549da33295d9b9344f2335d023e93a70bed6eafdc5bc2ac9b3b9ecfb75",
+  "rounds": 35,
+  "submittedBy": "flemming-n-larsen"
+}

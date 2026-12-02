@@ -3,8 +3,8 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 38.531,
-        "battles": 20,
+        "aps": 38.5127,
+        "battles": 22,
         "bot": "Fire 1.0.0",
         "epoch": 2,
         "name": "Fire",
@@ -13,7 +13,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "359634f499622980c2bf7a24f8ac88969cb40d433d2d57b981cb3393390b5e35"
+      "projectionId": "ae9b8f127eaf8b1a1b2d16e75431a0336f3bcd1c7e6f26ecaa385f36640fcf0a"
     },
     "melee": {
       "entry": {
