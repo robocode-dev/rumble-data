@@ -2,13 +2,34 @@
   "gameType": "1v1",
   "pairings": [
     {
-      "battles": 1,
+      "battles": 5,
+      "bots": [
+        "Corners 1.0.0",
+        "Crazy 1.0.0"
+      ]
+    },
+    {
+      "battles": 2,
+      "bots": [
+        "Corners 1.0.0",
+        "Fire 1.0.0"
+      ]
+    },
+    {
+      "battles": 2,
       "bots": [
         "Corners 1.0.0",
         "RamFire 1.0.0"
       ]
+    },
+    {
+      "battles": 3,
+      "bots": [
+        "Corners 1.0.0",
+        "SpinBot 1.0.0"
+      ]
     }
   ],
-  "projectionId": "bd140d383f7f45dd31d1b79e18662da9cdfaf831f0efbcf4bef599ceb9c540d3",
+  "projectionId": "8f99e260e8dbb7374a595111589cb4ccd993308a2c8da6a484a6cdc16473b2a9",
   "schemaVersion": 1
 }
