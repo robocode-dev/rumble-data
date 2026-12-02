@@ -4,17 +4,9 @@
     {
       "bots": [
         "Corners 1.0.0",
-        "Crazy 1.0.0"
-      ],
-      "have": 5,
-      "reason": "under-sampled"
-    },
-    {
-      "bots": [
-        "Corners 1.0.0",
         "Fire 1.0.0"
       ],
-      "have": 2,
+      "have": 3,
       "reason": "under-sampled"
     },
     {
@@ -22,8 +14,8 @@
         "Corners 1.0.0",
         "MizumoriBot 0.6.0-rc1"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 4,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -38,8 +30,8 @@
         "Corners 1.0.0",
         "Retcon 0.2.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -362,7 +354,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "8f99e260e8dbb7374a595111589cb4ccd993308a2c8da6a484a6cdc16473b2a9",
+  "projectionId": "16658efd089a4a0419544e29b9317fffeb887b3db563f5285af01f53a8fd12d5",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

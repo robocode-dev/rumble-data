@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "208d41ab-2429-46ce-b893-50cb90df66d2",
+  "client": {
+    "id": "flemming-rumble-01",
+    "version": "1.5.0"
+  },
+  "completedAt": "2026-12-02T16:10:50.075470400Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 2182,
+      "bulletKillBonus": 404,
+      "firstPlaces": 32,
+      "isTeam": false,
+      "lastSurvivorBonus": 320,
+      "name": "Crazy",
+      "ramDamage": 13,
+      "ramKillBonus": 0,
+      "rank": 1,
+      "secondPlaces": 3,
+      "survival": 1600,
+      "thirdPlaces": 0,
+      "totalScore": 4520,
+      "version": "1.0.0"
+    },
+    {
+      "bulletDamage": 1027,
+      "bulletKillBonus": 22,
+      "firstPlaces": 3,
+      "isTeam": false,
+      "lastSurvivorBonus": 30,
+      "name": "Corners",
+      "ramDamage": 6,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 32,
+      "survival": 150,
+      "thirdPlaces": 0,
+      "totalScore": 1236,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "5d040051724cd18d01f5e9ccbb170fec7f1b32d71692dd5825ba578bf45f69de",
+  "rounds": 35,
+  "submittedBy": "flemming-n-larsen"
+}

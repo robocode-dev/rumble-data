@@ -2,6 +2,28 @@
   "behaviorVersion": 2,
   "entries": [
     {
+      "aps": 97.5357,
+      "battles": 4,
+      "bot": "MizumoriBot 0.6.0-rc1",
+      "epoch": 2,
+      "name": "MizumoriBot",
+      "owner": "saka2279",
+      "pairings": 1,
+      "platform": "Python",
+      "version": "0.6.0-rc1"
+    },
+    {
+      "aps": 96.0337,
+      "battles": 1,
+      "bot": "Retcon 0.2.0",
+      "epoch": 2,
+      "name": "Retcon",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "0.2.0"
+    },
+    {
       "aps": 94.8449,
       "battles": 3,
       "bot": "SpinBot 1.0.0",
@@ -13,8 +35,8 @@
       "version": "1.0.0"
     },
     {
-      "aps": 81.3542,
-      "battles": 5,
+      "aps": 80.8796,
+      "battles": 9,
       "bot": "Crazy 1.0.0",
       "epoch": 2,
       "name": "Crazy",
@@ -35,8 +57,8 @@
       "version": "1.0.0"
     },
     {
-      "aps": 57.1659,
-      "battles": 2,
+      "aps": 56.5808,
+      "battles": 3,
       "bot": "Fire 1.0.0",
       "epoch": 2,
       "name": "Fire",
@@ -46,37 +68,15 @@
       "version": "1.0.0"
     },
     {
-      "aps": 22.599,
-      "battles": 12,
+      "aps": 16.3144,
+      "battles": 22,
       "bot": "Corners 1.0.0",
       "epoch": 2,
       "name": "Corners",
       "owner": "flemming-n-larsen",
-      "pairings": 4,
+      "pairings": 6,
       "platform": "JVM",
       "version": "1.0.0"
-    },
-    {
-      "aps": 0.0,
-      "battles": 0,
-      "bot": "MizumoriBot 0.6.0-rc1",
-      "epoch": 2,
-      "name": "MizumoriBot",
-      "owner": "saka2279",
-      "pairings": 0,
-      "platform": "Python",
-      "version": "0.6.0-rc1"
-    },
-    {
-      "aps": 0.0,
-      "battles": 0,
-      "bot": "Retcon 0.2.0",
-      "epoch": 2,
-      "name": "Retcon",
-      "owner": "flemming-n-larsen",
-      "pairings": 0,
-      "platform": "JVM",
-      "version": "0.2.0"
     },
     {
       "aps": 0.0,
@@ -113,6 +113,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "8f99e260e8dbb7374a595111589cb4ccd993308a2c8da6a484a6cdc16473b2a9",
+  "projectionId": "16658efd089a4a0419544e29b9317fffeb887b3db563f5285af01f53a8fd12d5",
   "schemaVersion": 1
 }
