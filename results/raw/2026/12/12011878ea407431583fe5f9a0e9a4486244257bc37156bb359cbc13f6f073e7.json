@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "ac7ae875-40d3-497d-a3be-9dffd123d71c",
+  "client": {
+    "id": "flemming-rumble-01",
+    "version": "1.5.0"
+  },
+  "completedAt": "2026-12-02T17:37:51.210670100Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 3274,
+      "bulletKillBonus": 654,
+      "firstPlaces": 35,
+      "isTeam": false,
+      "lastSurvivorBonus": 350,
+      "name": "Retcon",
+      "ramDamage": 193,
+      "ramKillBonus": 30,
+      "rank": 1,
+      "secondPlaces": 0,
+      "survival": 1750,
+      "thirdPlaces": 0,
+      "totalScore": 6252,
+      "version": "0.2.0"
+    },
+    {
+      "bulletDamage": 386,
+      "bulletKillBonus": 0,
+      "firstPlaces": 0,
+      "isTeam": false,
+      "lastSurvivorBonus": 0,
+      "name": "Corners",
+      "ramDamage": 7,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 35,
+      "survival": 0,
+      "thirdPlaces": 0,
+      "totalScore": 393,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "598f2c96cc44ca1e3dc5066c9fbfea612b1d08f15fd6b668a3e74b1b667c63e6",
+  "rounds": 35,
+  "submittedBy": "flemming-n-larsen"
+}
