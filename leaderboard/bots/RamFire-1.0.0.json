@@ -3,8 +3,8 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 65.42,
-        "battles": 18,
+        "aps": 65.4305,
+        "battles": 20,
         "bot": "RamFire 1.0.0",
         "epoch": 2,
         "name": "RamFire",
@@ -13,7 +13,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "b36ccd616f676d7207d17245e0e5ce0a240c0c9a658ce8574ca9295eb47d311f"
+      "projectionId": "359634f499622980c2bf7a24f8ac88969cb40d433d2d57b981cb3393390b5e35"
     },
     "melee": {
       "entry": {

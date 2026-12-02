@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "52eca8d9-9efb-4cd0-a4e9-ba6bc7813c8b",
+  "client": {
+    "id": "flemming-rumble-01",
+    "version": "1.5.0"
+  },
+  "completedAt": "2026-12-02T17:45:16.503456600Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 3262,
+      "bulletKillBonus": 489,
+      "firstPlaces": 23,
+      "isTeam": false,
+      "lastSurvivorBonus": 230,
+      "name": "Fire",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 1,
+      "secondPlaces": 12,
+      "survival": 1150,
+      "thirdPlaces": 0,
+      "totalScore": 5132,
+      "version": "1.0.0"
+    },
+    {
+      "bulletDamage": 2996,
+      "bulletKillBonus": 310,
+      "firstPlaces": 12,
+      "isTeam": false,
+      "lastSurvivorBonus": 120,
+      "name": "Corners",
+      "ramDamage": 1,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 23,
+      "survival": 600,
+      "thirdPlaces": 0,
+      "totalScore": 4028,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "ab4c0f43796b1fb29a30a7668f39a07c4c5a3b25fa081b896e95a4742e6ef32c",
+  "rounds": 35,
+  "submittedBy": "flemming-n-larsen"
+}
