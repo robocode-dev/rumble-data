@@ -154,6 +154,23 @@
       "version": "1.0.0"
     },
     {
+      "addedAt": "2026-12-07",
+      "authors": [
+        "SirStone"
+      ],
+      "gameTypes": [
+        "1v1"
+      ],
+      "name": "Gorehound",
+      "owner": "SirStone",
+      "path": "bots/java/Gorehound",
+      "platform": "JVM",
+      "sourceHash": "sha256:453dd7d4aedbbce188c8e3b322eccfdb585083eea01768b1db85ef75f3a05206",
+      "status": "active",
+      "teamMembers": [],
+      "version": "0.5.5"
+    },
+    {
       "addedAt": "2026-11-15",
       "authors": [
         "saka2279"
@@ -312,6 +329,6 @@
   ],
   "schemaVersion": 1,
   "source": "https://raw.githubusercontent.com/robocode-dev/rumble-bots/main/bots/index.json",
-  "sourceCommit": "ed1652b200f656d74938b5dada9953d131d5950c",
-  "sourceGeneratedAt": "2026-11-15T22:52:10Z"
+  "sourceCommit": "295e84a99a0dc1839f557e29b7f330dea60e7b80",
+  "sourceGeneratedAt": "2026-12-07T11:35:19Z"
 }

@@ -13,7 +13,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "59217c4d6e3789b636c0d103510811c90644847cc67918266f41e056538dc20d"
+      "projectionId": "52d3bab3553b0be0a51fba457a0eefccda597ab28cd2a3d0fdf36f941dbc2060"
     },
     "melee": {
       "entry": {
@@ -27,7 +27,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "473a8e556ec64013c0387b06ceb1513304046f04da880260cb3817a3d6e7d581"
+      "projectionId": "3b4f13bdb8b848ea33aac87a40a534499e95d3eb3148248bdda5e4d27636a071"
     }
   },
   "name": "TrackFire",

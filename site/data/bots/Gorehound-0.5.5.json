@@ -1,0 +1,22 @@
+{
+  "bot": "Gorehound 0.5.5",
+  "gameTypes": {
+    "1v1": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "Gorehound 0.5.5",
+        "epoch": 2,
+        "name": "Gorehound",
+        "owner": "SirStone",
+        "pairings": 0,
+        "platform": "JVM",
+        "version": "0.5.5"
+      },
+      "projectionId": "52d3bab3553b0be0a51fba457a0eefccda597ab28cd2a3d0fdf36f941dbc2060"
+    }
+  },
+  "name": "Gorehound",
+  "schemaVersion": 2,
+  "version": "0.5.5"
+}

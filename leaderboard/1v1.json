@@ -110,9 +110,20 @@
       "pairings": 7,
       "platform": "JVM",
       "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Gorehound 0.5.5",
+      "epoch": 2,
+      "name": "Gorehound",
+      "owner": "SirStone",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "0.5.5"
     }
   ],
   "gameType": "1v1",
-  "projectionId": "59217c4d6e3789b636c0d103510811c90644847cc67918266f41e056538dc20d",
+  "projectionId": "52d3bab3553b0be0a51fba457a0eefccda597ab28cd2a3d0fdf36f941dbc2060",
   "schemaVersion": 1
 }
