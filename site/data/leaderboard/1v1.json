@@ -2,13 +2,13 @@
   "behaviorVersion": 2,
   "entries": [
     {
-      "aps": 96.4487,
-      "battles": 8,
+      "aps": 96.7109,
+      "battles": 9,
       "bot": "Gorehound 0.5.5",
       "epoch": 2,
       "name": "Gorehound",
       "owner": "SirStone",
-      "pairings": 6,
+      "pairings": 7,
       "platform": "JVM",
       "version": "0.5.5"
     },
@@ -24,13 +24,13 @@
       "version": "0.6.0-rc1"
     },
     {
-      "aps": 84.6151,
-      "battles": 32,
+      "aps": 74.2526,
+      "battles": 33,
       "bot": "Retcon 0.2.0",
       "epoch": 2,
       "name": "Retcon",
       "owner": "flemming-n-larsen",
-      "pairings": 7,
+      "pairings": 8,
       "platform": "JVM",
       "version": "0.2.0"
     },
@@ -124,6 +124,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "97e4f8ecd6ebd35c4aa1a2c28de3ba0618777015c1880065e8ca5ebd4162c844",
+  "projectionId": "164fbdf8fa7df456ac4fa393445283fcb5b63c45cf34a56f0974a2d8e132fbf4",
   "schemaVersion": 1
 }
