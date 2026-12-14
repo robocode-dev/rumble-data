@@ -138,6 +138,13 @@
       "battles": 1,
       "bots": [
         "Gorehound 0.5.5",
+        "MizumoriBot 0.6.0-rc1"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Gorehound 0.5.5",
         "SpinBot 1.0.0"
       ]
     },
@@ -268,6 +275,6 @@
       ]
     }
   ],
-  "projectionId": "5f89be510b38f38e793ebfaf45aea41537e91fa49111f6019692e66ca573359c",
+  "projectionId": "97e4f8ecd6ebd35c4aa1a2c28de3ba0618777015c1880065e8ca5ebd4162c844",
   "schemaVersion": 1
 }

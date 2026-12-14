@@ -174,8 +174,8 @@
         "Gorehound 0.5.5",
         "MizumoriBot 0.6.0-rc1"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -394,7 +394,7 @@
       "reason": "under-sampled"
     }
   ],
-  "projectionId": "5f89be510b38f38e793ebfaf45aea41537e91fa49111f6019692e66ca573359c",
+  "projectionId": "97e4f8ecd6ebd35c4aa1a2c28de3ba0618777015c1880065e8ca5ebd4162c844",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

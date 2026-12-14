@@ -3,17 +3,17 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 97.3427,
-        "battles": 18,
+        "aps": 84.6674,
+        "battles": 19,
         "bot": "MizumoriBot 0.6.0-rc1",
         "epoch": 2,
         "name": "MizumoriBot",
         "owner": "saka2279",
-        "pairings": 5,
+        "pairings": 6,
         "platform": "Python",
         "version": "0.6.0-rc1"
       },
-      "projectionId": "5f89be510b38f38e793ebfaf45aea41537e91fa49111f6019692e66ca573359c"
+      "projectionId": "97e4f8ecd6ebd35c4aa1a2c28de3ba0618777015c1880065e8ca5ebd4162c844"
     }
   },
   "name": "MizumoriBot",

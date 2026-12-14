@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "65d2b56a-7c85-4012-9921-fa8d8ae200c4",
+  "client": {
+    "id": "flemming-rumble-01",
+    "version": "1.6.0"
+  },
+  "completedAt": "2026-12-14T15:08:08.094188Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 2121,
+      "bulletKillBonus": 395,
+      "firstPlaces": 31,
+      "isTeam": false,
+      "lastSurvivorBonus": 310,
+      "name": "Gorehound",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 1,
+      "secondPlaces": 4,
+      "survival": 1550,
+      "thirdPlaces": 0,
+      "totalScore": 4377,
+      "version": "0.5.5"
+    },
+    {
+      "bulletDamage": 893,
+      "bulletKillBonus": 51,
+      "firstPlaces": 4,
+      "isTeam": false,
+      "lastSurvivorBonus": 40,
+      "name": "MizumoriBot",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 31,
+      "survival": 200,
+      "thirdPlaces": 0,
+      "totalScore": 1184,
+      "version": "0.6.0-rc1"
+    }
+  ],
+  "payloadHash": "13e941cb8a2f3955e6f9ba18c94658e664753624586cffbeb834bafddb83cf9b",
+  "rounds": 35,
+  "submittedBy": "flemming-n-larsen"
+}

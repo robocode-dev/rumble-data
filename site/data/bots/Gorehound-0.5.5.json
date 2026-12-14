@@ -3,17 +3,17 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 99.9967,
-        "battles": 7,
+        "aps": 96.4487,
+        "battles": 8,
         "bot": "Gorehound 0.5.5",
         "epoch": 2,
         "name": "Gorehound",
         "owner": "SirStone",
-        "pairings": 5,
+        "pairings": 6,
         "platform": "JVM",
         "version": "0.5.5"
       },
-      "projectionId": "5f89be510b38f38e793ebfaf45aea41537e91fa49111f6019692e66ca573359c"
+      "projectionId": "97e4f8ecd6ebd35c4aa1a2c28de3ba0618777015c1880065e8ca5ebd4162c844"
     }
   },
   "name": "Gorehound",

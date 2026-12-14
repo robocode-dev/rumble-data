@@ -2,24 +2,24 @@
   "behaviorVersion": 2,
   "entries": [
     {
-      "aps": 99.9967,
-      "battles": 7,
+      "aps": 96.4487,
+      "battles": 8,
       "bot": "Gorehound 0.5.5",
       "epoch": 2,
       "name": "Gorehound",
       "owner": "SirStone",
-      "pairings": 5,
+      "pairings": 6,
       "platform": "JVM",
       "version": "0.5.5"
     },
     {
-      "aps": 97.3427,
-      "battles": 18,
+      "aps": 84.6674,
+      "battles": 19,
       "bot": "MizumoriBot 0.6.0-rc1",
       "epoch": 2,
       "name": "MizumoriBot",
       "owner": "saka2279",
-      "pairings": 5,
+      "pairings": 6,
       "platform": "Python",
       "version": "0.6.0-rc1"
     },
@@ -124,6 +124,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "5f89be510b38f38e793ebfaf45aea41537e91fa49111f6019692e66ca573359c",
+  "projectionId": "97e4f8ecd6ebd35c4aa1a2c28de3ba0618777015c1880065e8ca5ebd4162c844",
   "schemaVersion": 1
 }
