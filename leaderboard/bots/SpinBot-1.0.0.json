@@ -3,17 +3,17 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 69.2423,
-        "battles": 31,
+        "aps": 61.5487,
+        "battles": 32,
         "bot": "SpinBot 1.0.0",
         "epoch": 2,
         "name": "SpinBot",
         "owner": "flemming-n-larsen",
-        "pairings": 8,
+        "pairings": 9,
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "52d3bab3553b0be0a51fba457a0eefccda597ab28cd2a3d0fdf36f941dbc2060"
+      "projectionId": "daeaaeee1b78ed7edc147f396c96aafce1cf922419d22deb18700cfa4da30c69"
     },
     "melee": {
       "entry": {

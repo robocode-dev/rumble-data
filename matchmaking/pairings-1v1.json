@@ -47,6 +47,13 @@
       "battles": 1,
       "bots": [
         "Crazy 1.0.0",
+        "Gorehound 0.5.5"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Crazy 1.0.0",
         "RamFire 1.0.0"
       ]
     },
@@ -82,6 +89,13 @@
       "battles": 1,
       "bots": [
         "Fire 1.0.0",
+        "Gorehound 0.5.5"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Fire 1.0.0",
         "RamFire 1.0.0"
       ]
     },
@@ -104,6 +118,20 @@
       "bots": [
         "Fire 1.0.0",
         "Walls 1.0.0"
+      ]
+    },
+    {
+      "battles": 1,
+      "bots": [
+        "Gorehound 0.5.5",
+        "SpinBot 1.0.0"
+      ]
+    },
+    {
+      "battles": 2,
+      "bots": [
+        "Gorehound 0.5.5",
+        "TrackFire 1.0.0"
       ]
     },
     {
@@ -226,6 +254,6 @@
       ]
     }
   ],
-  "projectionId": "52d3bab3553b0be0a51fba457a0eefccda597ab28cd2a3d0fdf36f941dbc2060",
+  "projectionId": "daeaaeee1b78ed7edc147f396c96aafce1cf922419d22deb18700cfa4da30c69",
   "schemaVersion": 1
 }

@@ -2,6 +2,17 @@
   "behaviorVersion": 2,
   "entries": [
     {
+      "aps": 100.0,
+      "battles": 5,
+      "bot": "Gorehound 0.5.5",
+      "epoch": 2,
+      "name": "Gorehound",
+      "owner": "SirStone",
+      "pairings": 4,
+      "platform": "JVM",
+      "version": "0.5.5"
+    },
+    {
       "aps": 96.7522,
       "battles": 17,
       "bot": "MizumoriBot 0.6.0-rc1",
@@ -24,13 +35,13 @@
       "version": "0.2.0"
     },
     {
-      "aps": 69.2423,
-      "battles": 31,
+      "aps": 61.5487,
+      "battles": 32,
       "bot": "SpinBot 1.0.0",
       "epoch": 2,
       "name": "SpinBot",
       "owner": "flemming-n-larsen",
-      "pairings": 8,
+      "pairings": 9,
       "platform": "JVM",
       "version": "1.0.0"
     },
@@ -46,17 +57,6 @@
       "version": "1.0.0"
     },
     {
-      "aps": 56.2223,
-      "battles": 14,
-      "bot": "Crazy 1.0.0",
-      "epoch": 2,
-      "name": "Crazy",
-      "owner": "flemming-n-larsen",
-      "pairings": 6,
-      "platform": "JVM",
-      "version": "1.0.0"
-    },
-    {
       "aps": 54.1717,
       "battles": 7,
       "bot": "Walls 1.0.0",
@@ -68,24 +68,35 @@
       "version": "1.0.0"
     },
     {
-      "aps": 38.5005,
-      "battles": 35,
-      "bot": "Fire 1.0.0",
+      "aps": 48.1905,
+      "battles": 15,
+      "bot": "Crazy 1.0.0",
       "epoch": 2,
-      "name": "Fire",
+      "name": "Crazy",
       "owner": "flemming-n-larsen",
-      "pairings": 5,
+      "pairings": 7,
       "platform": "JVM",
       "version": "1.0.0"
     },
     {
-      "aps": 37.4778,
-      "battles": 7,
+      "aps": 32.7931,
+      "battles": 9,
       "bot": "TrackFire 1.0.0",
       "epoch": 2,
       "name": "TrackFire",
       "owner": "flemming-n-larsen",
-      "pairings": 7,
+      "pairings": 8,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 32.0837,
+      "battles": 36,
+      "bot": "Fire 1.0.0",
+      "epoch": 2,
+      "name": "Fire",
+      "owner": "flemming-n-larsen",
+      "pairings": 6,
       "platform": "JVM",
       "version": "1.0.0"
     },
@@ -110,20 +121,9 @@
       "pairings": 7,
       "platform": "JVM",
       "version": "1.0.0"
-    },
-    {
-      "aps": 0.0,
-      "battles": 0,
-      "bot": "Gorehound 0.5.5",
-      "epoch": 2,
-      "name": "Gorehound",
-      "owner": "SirStone",
-      "pairings": 0,
-      "platform": "JVM",
-      "version": "0.5.5"
     }
   ],
   "gameType": "1v1",
-  "projectionId": "52d3bab3553b0be0a51fba457a0eefccda597ab28cd2a3d0fdf36f941dbc2060",
+  "projectionId": "daeaaeee1b78ed7edc147f396c96aafce1cf922419d22deb18700cfa4da30c69",
   "schemaVersion": 1
 }

@@ -1,0 +1,53 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "075eb2e0-d8b0-4383-a064-2d94778a067d",
+  "client": {
+    "id": "flemming-rumble-01",
+    "version": "development"
+  },
+  "completedAt": "2026-12-14T14:28:31.446014762Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 3018,
+      "bulletKillBonus": 603,
+      "firstPlaces": 35,
+      "isTeam": false,
+      "lastSurvivorBonus": 350,
+      "name": "Gorehound",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 1,
+      "secondPlaces": 0,
+      "survival": 1750,
+      "thirdPlaces": 0,
+      "totalScore": 5721,
+      "version": "0.5.5"
+    },
+    {
+      "bulletDamage": 0,
+      "bulletKillBonus": 0,
+      "firstPlaces": 0,
+      "isTeam": false,
+      "lastSurvivorBonus": 0,
+      "name": "TrackFire",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 35,
+      "survival": 0,
+      "thirdPlaces": 0,
+      "totalScore": 0,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "9fb2fab69ea388c4a03958400416599b0c8362c1d3c4ee4359d546a59205e282",
+  "replayHash": "sha256:509c3ffc16fdc19224f3dae2ee5d469c6a8ee5369f749bcde36a1e9555c9ba84",
+  "rounds": 35,
+  "selectionSeed": -2445200555202556887,
+  "submittedBy": "flemming-n-larsen"
+}
