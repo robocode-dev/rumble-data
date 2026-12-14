@@ -2,8 +2,8 @@
   "behaviorVersion": 2,
   "entries": [
     {
-      "aps": 99.9933,
-      "battles": 6,
+      "aps": 99.9967,
+      "battles": 7,
       "bot": "Gorehound 0.5.5",
       "epoch": 2,
       "name": "Gorehound",
@@ -101,8 +101,8 @@
       "version": "1.0.0"
     },
     {
-      "aps": 14.2607,
-      "battles": 126,
+      "aps": 14.2584,
+      "battles": 127,
       "bot": "Corners 1.0.0",
       "epoch": 2,
       "name": "Corners",
@@ -124,6 +124,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "fc686a79b4f1f0a2ecf456c8894a3f85309670e8b890c35dcc0eb08b9d99cfea",
+  "projectionId": "5f89be510b38f38e793ebfaf45aea41537e91fa49111f6019692e66ca573359c",
   "schemaVersion": 1
 }

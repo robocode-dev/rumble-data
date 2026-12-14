@@ -3,8 +3,8 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 99.9933,
-        "battles": 6,
+        "aps": 99.9967,
+        "battles": 7,
         "bot": "Gorehound 0.5.5",
         "epoch": 2,
         "name": "Gorehound",
@@ -13,7 +13,7 @@
         "platform": "JVM",
         "version": "0.5.5"
       },
-      "projectionId": "fc686a79b4f1f0a2ecf456c8894a3f85309670e8b890c35dcc0eb08b9d99cfea"
+      "projectionId": "5f89be510b38f38e793ebfaf45aea41537e91fa49111f6019692e66ca573359c"
     }
   },
   "name": "Gorehound",
