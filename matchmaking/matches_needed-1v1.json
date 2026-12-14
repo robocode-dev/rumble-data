@@ -6,8 +6,8 @@
         "Corners 1.0.0",
         "Gorehound 0.5.5"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -394,7 +394,7 @@
       "reason": "under-sampled"
     }
   ],
-  "projectionId": "7d8d2a35db1846bdfe65664f13e39282b3cf9c37797a19d16bc4e8986de1ca2d",
+  "projectionId": "fc686a79b4f1f0a2ecf456c8894a3f85309670e8b890c35dcc0eb08b9d99cfea",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

@@ -2,13 +2,13 @@
   "behaviorVersion": 2,
   "entries": [
     {
-      "aps": 100.0,
-      "battles": 5,
+      "aps": 99.9933,
+      "battles": 6,
       "bot": "Gorehound 0.5.5",
       "epoch": 2,
       "name": "Gorehound",
       "owner": "SirStone",
-      "pairings": 4,
+      "pairings": 5,
       "platform": "JVM",
       "version": "0.5.5"
     },
@@ -101,13 +101,13 @@
       "version": "1.0.0"
     },
     {
-      "aps": 16.632,
-      "battles": 125,
+      "aps": 14.2607,
+      "battles": 126,
       "bot": "Corners 1.0.0",
       "epoch": 2,
       "name": "Corners",
       "owner": "flemming-n-larsen",
-      "pairings": 6,
+      "pairings": 7,
       "platform": "JVM",
       "version": "1.0.0"
     },
@@ -124,6 +124,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "7d8d2a35db1846bdfe65664f13e39282b3cf9c37797a19d16bc4e8986de1ca2d",
+  "projectionId": "fc686a79b4f1f0a2ecf456c8894a3f85309670e8b890c35dcc0eb08b9d99cfea",
   "schemaVersion": 1
 }
