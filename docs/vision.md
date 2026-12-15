@@ -22,7 +22,7 @@ The problem it addresses: a ranked leaderboard that many independent, untrusted 
 
 - Accepted facts are immutable; moderation acts by excluding or re-deriving, never by editing history.
 - CI is the only writer of accepted facts and generated projections on `main` — humans change policy or source through reviewed pull requests, not by hand-editing results.
-- Everything needed to reproduce ingestion and the dashboard must be public: the quarterly fork drill (`GOVERNANCE.md`) exists specifically to prove the project does not secretly depend on private credentials or services.
+- Everything needed to reproduce ingestion and the dashboard must be public: an on-demand recovery check (`GOVERNANCE.md`) exists specifically to prove the project does not secretly depend on private credentials or services.
 - Generated projections are disposable and must always be re-derivable from repository-tracked inputs (`scripts/aggregate.py`); the raw facts are the only source of truth.
 
 **Recognizing success:** contributors can submit results and see them ranked within one ingestion cycle; a disputed result can be excluded and the leaderboard recomputed without any accepted fact being altered; a fresh fork can rebuild the same dashboard from public inputs alone.

@@ -14,4 +14,4 @@ enforcement: human
 
 A fork of this repository, with only its own workflows and Pages enabled, must be able to run aggregation and reproduce ingestion and the dashboard without personal credentials or external services.
 
-**Residual:** verified only by a quarterly manual drill (fork, enable workflows and Pages, run aggregation locally, record the result in a governance issue) — there is no automated check that a change has not quietly introduced a private dependency (a secret, a non-public service call, an undocumented manual step) between drills.
+**Residual:** checked manually as needed using an isolated copy and test data — there is no automated check that a change has not quietly introduced a private dependency (a secret, a non-public service call, an undocumented manual step) between drills.

@@ -34,4 +34,4 @@ Move the selected individual facts to the archive branch in the same operation. 
 
 ## Fork drill
 
-Once each quarter, fork the repository, enable its workflows and Pages, run aggregation locally, and record the result in a governance issue. The drill must show that public source and documentation are enough to recover result ingestion and the dashboard without personal credentials or external services.
+A maintainer can check recovery as needed in an isolated local copy. Use test results to run ingestion and aggregation and preview the dashboard locally. This checks that the public source and documentation are sufficient to recover those functions without personal credentials or external services. Keep test submissions, generated results and dashboard output out of the production repository and public rankings.
