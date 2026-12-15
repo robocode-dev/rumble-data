@@ -34,4 +34,4 @@ Move the selected individual facts to the archive branch in the same operation. 
 
 ## Fork drill
 
-A maintainer can check recovery as needed in an isolated local copy. Use test results to run ingestion and aggregation and preview the dashboard locally. This checks that the public source and documentation are sufficient to recover those functions without personal credentials or external services. Keep test submissions, generated results and dashboard output out of the production repository and public rankings.
+A maintainer can check recovery as needed in an isolated local copy. Use test results to run ingestion and aggregation and preview the dashboard locally. This checks that the public source and documentation are sufficient to recover those functions without personal credentials or external services. For any hosted ingestion, aggregation or dashboard check, use only Test Rumble (`robocode-dev/rumble-data-test`). Never run the recovery exercise against the public Rumble or send test submissions, results or dashboard output there.
