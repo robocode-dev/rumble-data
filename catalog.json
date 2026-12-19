@@ -325,10 +325,27 @@
       "status": "active",
       "teamMembers": [],
       "version": "1.0.0"
+    },
+    {
+      "addedAt": "2026-12-19",
+      "authors": [
+        "weiha"
+      ],
+      "gameTypes": [
+        "1v1"
+      ],
+      "name": "XiaoQi",
+      "owner": "wsy2026-ops",
+      "path": "bots/python/XiaoQi",
+      "platform": "Python",
+      "sourceHash": "sha256:aec1c9544bffa3cdf93ea4749304f9f0135432804b3039b12ec15fdbfd82fd04",
+      "status": "active",
+      "teamMembers": [],
+      "version": "1.0.0"
     }
   ],
   "schemaVersion": 1,
   "source": "https://raw.githubusercontent.com/robocode-dev/rumble-bots/main/bots/index.json",
-  "sourceCommit": "295e84a99a0dc1839f557e29b7f330dea60e7b80",
-  "sourceGeneratedAt": "2026-12-07T11:35:19Z"
+  "sourceCommit": "2489739573a0609f05f0e127f36ced5620c78b10",
+  "sourceGeneratedAt": "2026-12-19T08:25:39Z"
 }

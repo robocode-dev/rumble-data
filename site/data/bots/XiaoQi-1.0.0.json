@@ -1,0 +1,22 @@
+{
+  "bot": "XiaoQi 1.0.0",
+  "gameTypes": {
+    "1v1": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "XiaoQi 1.0.0",
+        "epoch": 2,
+        "name": "XiaoQi",
+        "owner": "wsy2026-ops",
+        "pairings": 0,
+        "platform": "Python",
+        "version": "1.0.0"
+      },
+      "projectionId": "98cb155e42e7f2a597a54e47fbc331d18b2025b6432663e111de12ecfe4324d5"
+    }
+  },
+  "name": "XiaoQi",
+  "schemaVersion": 2,
+  "version": "1.0.0"
+}

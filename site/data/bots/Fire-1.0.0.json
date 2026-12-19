@@ -13,7 +13,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "164fbdf8fa7df456ac4fa393445283fcb5b63c45cf34a56f0974a2d8e132fbf4"
+      "projectionId": "98cb155e42e7f2a597a54e47fbc331d18b2025b6432663e111de12ecfe4324d5"
     },
     "melee": {
       "entry": {
@@ -27,7 +27,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "3b4f13bdb8b848ea33aac87a40a534499e95d3eb3148248bdda5e4d27636a071"
+      "projectionId": "56b9e21b409dd091746df7d92ed97aa9253580e531e8ce07f64b30dd2b4f47f9"
     }
   },
   "name": "Fire",

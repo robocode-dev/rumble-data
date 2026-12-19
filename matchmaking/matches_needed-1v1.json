@@ -35,6 +35,14 @@
     },
     {
       "bots": [
+        "Corners 1.0.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "Crazy 1.0.0",
         "Fire 1.0.0"
       ],
@@ -107,6 +115,14 @@
     },
     {
       "bots": [
+        "Crazy 1.0.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "Fire 1.0.0",
         "Gorehound 0.5.5"
       ],
@@ -171,6 +187,14 @@
     },
     {
       "bots": [
+        "Fire 1.0.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "Gorehound 0.5.5",
         "MizumoriBot 0.6.0-rc1"
       ],
@@ -227,6 +251,14 @@
     },
     {
       "bots": [
+        "Gorehound 0.5.5",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "MizumoriBot 0.6.0-rc1",
         "RamFire 1.0.0"
       ],
@@ -275,6 +307,14 @@
     },
     {
       "bots": [
+        "MizumoriBot 0.6.0-rc1",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "RamFire 1.0.0",
         "Retcon 0.2.0"
       ],
@@ -315,6 +355,14 @@
     },
     {
       "bots": [
+        "RamFire 1.0.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "Retcon 0.2.0",
         "SpinBot 1.0.0"
       ],
@@ -347,6 +395,14 @@
     },
     {
       "bots": [
+        "Retcon 0.2.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "SpinBot 1.0.0",
         "Target 1.0.0"
       ],
@@ -371,6 +427,14 @@
     },
     {
       "bots": [
+        "SpinBot 1.0.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "Target 1.0.0",
         "TrackFire 1.0.0"
       ],
@@ -387,14 +451,38 @@
     },
     {
       "bots": [
+        "Target 1.0.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
         "TrackFire 1.0.0",
         "Walls 1.0.0"
       ],
       "have": 1,
       "reason": "under-sampled"
+    },
+    {
+      "bots": [
+        "TrackFire 1.0.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "Walls 1.0.0",
+        "XiaoQi 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
     }
   ],
-  "projectionId": "164fbdf8fa7df456ac4fa393445283fcb5b63c45cf34a56f0974a2d8e132fbf4",
+  "projectionId": "98cb155e42e7f2a597a54e47fbc331d18b2025b6432663e111de12ecfe4324d5",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }
