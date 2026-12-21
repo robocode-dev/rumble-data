@@ -57,13 +57,13 @@
       "version": "1.0.0"
     },
     {
-      "aps": 54.1717,
-      "battles": 7,
+      "aps": 53.7811,
+      "battles": 8,
       "bot": "Walls 1.0.0",
       "epoch": 2,
       "name": "Walls",
       "owner": "flemming-n-larsen",
-      "pairings": 7,
+      "pairings": 8,
       "platform": "JVM",
       "version": "1.0.0"
     },
@@ -79,8 +79,8 @@
       "version": "1.0.0"
     },
     {
-      "aps": 39.3259,
-      "battles": 10,
+      "aps": 39.3893,
+      "battles": 12,
       "bot": "TrackFire 1.0.0",
       "epoch": 2,
       "name": "TrackFire",
@@ -101,24 +101,24 @@
       "version": "1.0.0"
     },
     {
-      "aps": 13.5275,
-      "battles": 128,
+      "aps": 25.6602,
+      "battles": 132,
       "bot": "Corners 1.0.0",
       "epoch": 2,
       "name": "Corners",
       "owner": "flemming-n-larsen",
-      "pairings": 8,
+      "pairings": 10,
       "platform": "JVM",
       "version": "1.0.0"
     },
     {
-      "aps": 0.2038,
-      "battles": 7,
+      "aps": 0.1783,
+      "battles": 8,
       "bot": "Target 1.0.0",
       "epoch": 2,
       "name": "Target",
       "owner": "flemming-n-larsen",
-      "pairings": 7,
+      "pairings": 8,
       "platform": "JVM",
       "version": "1.0.0"
     },
@@ -135,6 +135,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "3fcf00aa7e5a41466dd79f5f08e68c4b5b57fab2de91c1f21adaedd45e243bc2",
+  "projectionId": "1741cdd5ad8130acc83712e13ce300de360359965914e3de2cf8746419de9e3d",
   "schemaVersion": 1
 }

@@ -14,15 +14,15 @@
         "Corners 1.0.0",
         "Target 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
         "Corners 1.0.0",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
+      "have": 3,
       "reason": "under-sampled"
     },
     {
@@ -30,8 +30,8 @@
         "Corners 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -482,7 +482,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "3fcf00aa7e5a41466dd79f5f08e68c4b5b57fab2de91c1f21adaedd45e243bc2",
+  "projectionId": "1741cdd5ad8130acc83712e13ce300de360359965914e3de2cf8746419de9e3d",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

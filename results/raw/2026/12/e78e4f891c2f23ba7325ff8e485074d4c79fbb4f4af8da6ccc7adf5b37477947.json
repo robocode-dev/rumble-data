@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "edeef8fc-d497-406d-bde2-d0cfae4d8116",
+  "client": {
+    "id": "kirblol-2d7e9eb8",
+    "version": "1.6.0"
+  },
+  "completedAt": "2026-12-21T16:04:41.081471900Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 3511,
+      "bulletKillBonus": 702,
+      "firstPlaces": 35,
+      "isTeam": false,
+      "lastSurvivorBonus": 350,
+      "name": "TrackFire",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 1,
+      "secondPlaces": 0,
+      "survival": 1750,
+      "thirdPlaces": 0,
+      "totalScore": 6313,
+      "version": "1.0.0"
+    },
+    {
+      "bulletDamage": 520,
+      "bulletKillBonus": 0,
+      "firstPlaces": 0,
+      "isTeam": false,
+      "lastSurvivorBonus": 0,
+      "name": "Corners",
+      "ramDamage": 5,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 35,
+      "survival": 0,
+      "thirdPlaces": 0,
+      "totalScore": 525,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "dea1777d967bc149b67ce21375120d96ceb97939e042fda6110fc1094006b002",
+  "rounds": 35,
+  "submittedBy": "kirblol"
+}

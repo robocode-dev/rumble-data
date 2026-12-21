@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "79afe2a9-9354-4881-bed0-14ba6c2b7c91",
+  "client": {
+    "id": "kirblol-2d7e9eb8",
+    "version": "1.6.0"
+  },
+  "completedAt": "2026-12-21T16:06:39.380450600Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 2598,
+      "bulletKillBonus": 260,
+      "firstPlaces": 16,
+      "isTeam": false,
+      "lastSurvivorBonus": 160,
+      "name": "Walls",
+      "ramDamage": 154,
+      "ramKillBonus": 0,
+      "rank": 1,
+      "secondPlaces": 19,
+      "survival": 800,
+      "thirdPlaces": 0,
+      "totalScore": 3972,
+      "version": "1.0.0"
+    },
+    {
+      "bulletDamage": 2489,
+      "bulletKillBonus": 177,
+      "firstPlaces": 19,
+      "isTeam": false,
+      "lastSurvivorBonus": 190,
+      "name": "Corners",
+      "ramDamage": 2,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 16,
+      "survival": 950,
+      "thirdPlaces": 0,
+      "totalScore": 3809,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "84ed950af4a839820aa32846c8a69d42815ff044a13309933459af07416189d9",
+  "rounds": 35,
+  "submittedBy": "kirblol"
+}
