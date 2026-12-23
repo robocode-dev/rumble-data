@@ -13,7 +13,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "1741cdd5ad8130acc83712e13ce300de360359965914e3de2cf8746419de9e3d"
+      "projectionId": "5cdf3dea164f02ca641cd65fc9779513e59390e4c82ec4085ac25e14eea0d6db"
     },
     "melee": {
       "entry": {
@@ -27,7 +27,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "56b9e21b409dd091746df7d92ed97aa9253580e531e8ce07f64b30dd2b4f47f9"
+      "projectionId": "affcd4db4b0205915eaef417c97dd9f44fa47367db288107021eb1d4c0fd0f92"
     }
   },
   "name": "SpinBot",

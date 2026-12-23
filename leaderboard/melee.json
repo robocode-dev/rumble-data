@@ -37,6 +37,17 @@
     {
       "aps": 0.0,
       "battles": 0,
+      "bot": "GigixBot 2.0.0",
+      "epoch": 2,
+      "name": "GigixBot",
+      "owner": "gigix",
+      "pairings": 0,
+      "platform": "Python",
+      "version": "2.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
       "bot": "RamFire 1.0.0",
       "epoch": 2,
       "name": "RamFire",
@@ -102,6 +113,6 @@
     }
   ],
   "gameType": "melee",
-  "projectionId": "56b9e21b409dd091746df7d92ed97aa9253580e531e8ce07f64b30dd2b4f47f9",
+  "projectionId": "affcd4db4b0205915eaef417c97dd9f44fa47367db288107021eb1d4c0fd0f92",
   "schemaVersion": 1
 }

@@ -20,6 +20,14 @@
     {
       "bots": [
         "Corners 1.0.0",
+        "GigixBot 2.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "Corners 1.0.0",
         "RamFire 1.0.0"
       ],
       "have": 0,
@@ -76,6 +84,14 @@
     {
       "bots": [
         "Crazy 1.0.0",
+        "GigixBot 2.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "Crazy 1.0.0",
         "RamFire 1.0.0"
       ],
       "have": 0,
@@ -124,6 +140,14 @@
     {
       "bots": [
         "Fire 1.0.0",
+        "GigixBot 2.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "Fire 1.0.0",
         "RamFire 1.0.0"
       ],
       "have": 0,
@@ -164,6 +188,54 @@
     {
       "bots": [
         "Fire 1.0.0",
+        "Walls 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "GigixBot 2.0.0",
+        "RamFire 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "GigixBot 2.0.0",
+        "Retcon 0.2.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "GigixBot 2.0.0",
+        "SpinBot 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "GigixBot 2.0.0",
+        "Target 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "GigixBot 2.0.0",
+        "TrackFire 1.0.0"
+      ],
+      "have": 0,
+      "reason": "new-bot"
+    },
+    {
+      "bots": [
+        "GigixBot 2.0.0",
         "Walls 1.0.0"
       ],
       "have": 0,
@@ -290,7 +362,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "56b9e21b409dd091746df7d92ed97aa9253580e531e8ce07f64b30dd2b4f47f9",
+  "projectionId": "affcd4db4b0205915eaef417c97dd9f44fa47367db288107021eb1d4c0fd0f92",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

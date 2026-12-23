@@ -154,6 +154,25 @@
       "version": "1.0.0"
     },
     {
+      "addedAt": "2026-12-23",
+      "authors": [
+        "Jeff Xiong"
+      ],
+      "gameTypes": [
+        "1v1",
+        "melee",
+        "twinduel"
+      ],
+      "name": "GigixBot",
+      "owner": "gigix",
+      "path": "bots/python/GigixBot",
+      "platform": "Python",
+      "sourceHash": "sha256:e22d4a1a9b8f328517f29dbdb7880bfd813ef6c1551fb161e0474c4c6c08951b",
+      "status": "active",
+      "teamMembers": [],
+      "version": "2.0.0"
+    },
+    {
       "addedAt": "2026-12-07",
       "authors": [
         "SirStone"
@@ -346,6 +365,6 @@
   ],
   "schemaVersion": 1,
   "source": "https://raw.githubusercontent.com/robocode-dev/rumble-bots/main/bots/index.json",
-  "sourceCommit": "2489739573a0609f05f0e127f36ced5620c78b10",
-  "sourceGeneratedAt": "2026-12-19T08:25:39Z"
+  "sourceCommit": "e1a75a3d7c835912d0063982b6f0f4636f4836e4",
+  "sourceGeneratedAt": "2026-12-23T02:29:53Z"
 }
