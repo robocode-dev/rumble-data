@@ -2,13 +2,17 @@
 
 from __future__ import annotations
 
+import io
 import json
 import subprocess
 import sys
 import tempfile
 import unittest
 from datetime import datetime, timezone
+from http.client import IncompleteRead
 from pathlib import Path
+from unittest.mock import patch
+from urllib.error import HTTPError, URLError
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -19,7 +23,7 @@ from common import normalized_catalog_bots
 from compact import compact
 from ingest import ingest
 from publication import publish_current, rollover
-from sync_catalog import sync, synchronized_catalog
+from sync_catalog import RETRY_DELAYS_SECONDS, fetch_source, sync, synchronized_catalog
 from validate import RepositoryError, ValidationError, engine_pin
 
 
@@ -464,6 +468,38 @@ class RumbleDataTests(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, "unknown or inactive team member"):
             synchronized_catalog(catalog, lambda _: json.dumps(source).encode("utf-8"))
+
+    def fetch_with(self, *outcomes: object) -> tuple[bytes | Exception, int, list[int]]:
+        """Run the real fetch against scripted responses; return its outcome, request count and waits."""
+        with patch("sync_catalog.urlopen", side_effect=outcomes) as request, patch("sync_catalog.time.sleep") as sleep, patch("builtins.print"):
+            try:
+                outcome: bytes | Exception = fetch_source("https://example.test/bots/index.json")
+            except OSError as error:
+                outcome = error
+        return outcome, request.call_count, [call.args[0] for call in sleep.call_args_list]
+
+    @staticmethod
+    def http_error(code: int) -> HTTPError:
+        return HTTPError("https://example.test/bots/index.json", code, "scripted", {}, io.BytesIO())
+
+    def testUnitPositive_catalog_fetch_tries_again_after_a_temporary_failure(self) -> None:
+        for failure in (self.http_error(503), self.http_error(429), URLError("connection refused"), TimeoutError("timed out"), IncompleteRead(b"")):
+            with self.subTest(failure=repr(failure)):
+                self.assertEqual((b"{}", 2, [RETRY_DELAYS_SECONDS[0]]), self.fetch_with(failure, io.BytesIO(b"{}")))
+
+    def testUnitNegative_catalog_fetch_does_not_repeat_a_permanent_failure(self) -> None:
+        for code in (403, 404):
+            with self.subTest(code=code):
+                outcome, requests, waits = self.fetch_with(self.http_error(code))
+                self.assertEqual((code, 1, []), (outcome.code, requests, waits))
+
+    def testUnitNegative_catalog_fetch_fails_when_the_source_stays_unavailable(self) -> None:
+        attempts = len(RETRY_DELAYS_SECONDS) + 1
+        for make_failure in (lambda: self.http_error(503), lambda: IncompleteRead(b"")):
+            with self.subTest(failure=repr(make_failure())):
+                outcome, requests, waits = self.fetch_with(*(make_failure() for _ in range(attempts)))
+                self.assertIsInstance(outcome, OSError)
+                self.assertEqual((attempts, list(RETRY_DELAYS_SECONDS)), (requests, waits))
 
     def testRDA003_IntegrationPositive_compaction_preserves_deterministic_projection(self) -> None:
         ingest(self.root, self.envelope(), account="alice")

@@ -10,6 +10,8 @@ title: Bot catalog synchronization — design
 
 `scripts/sync_catalog.py` reads the currently stored `catalog.json`, requires it to declare an `https://` `source` URL, fetches that source with an explicit `User-Agent`, and requires the source to declare `schemaVersion: 1`. It replaces the local file with `schemaVersion`, `source`, `sourceCommit`, `sourceGeneratedAt` (both passed through from the source, unvalidated beyond presence), and `bots` — the source's bot list run through the same `common.normalized_catalog_bots` team-membership contract that `CAP-001`'s validation and aggregation use.
 
+A temporary fetch failure (HTTP 408, 429 or 5xx, a network error, or a broken response) is tried again after 5, 15 and 45 seconds, so a brief outage at the source does not fail the scheduled run. A permanent answer such as 404 and an invalid catalog fail at once, and a source that stays unavailable fails the run after the fourth attempt; `catalog.json` is untouched in every failing case.
+
 `normalized_catalog_bots` is the single shared rule both capabilities depend on:
 
 - every entry's `teamMembers` must be an empty list, or a list of exactly two non-empty string identities;

@@ -5,20 +5,40 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
+from http.client import HTTPException
 from pathlib import Path
 from typing import Callable, Any
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from common import normalized_catalog_bots, read_json, write_json
 
 Fetch = Callable[[str], bytes]
 
+RETRY_DELAYS_SECONDS = (5, 15, 45)
+
 
 def fetch_source(url: str) -> bytes:
-    """Fetch the declared catalog source with an explicit user agent."""
+    """Fetch the declared catalog source, trying again after a temporary server or network failure."""
     request = Request(url, headers={"User-Agent": "tank-royale-rumble-data-catalog-sync"})
-    with urlopen(request, timeout=30) as response:
-        return response.read()
+    for delay in (*RETRY_DELAYS_SECONDS, None):
+        try:
+            with urlopen(request, timeout=30) as response:
+                return response.read()
+        except (OSError, HTTPException) as error:
+            if delay is None or not is_temporary(error):
+                if isinstance(error, OSError):
+                    raise
+                raise OSError(f"incomplete or invalid HTTP response: {error}") from error
+            print(f"catalog source is temporarily unavailable ({error}); trying again in {delay} seconds", flush=True)
+            time.sleep(delay)
+    raise AssertionError("unreachable")
+
+
+def is_temporary(error: Exception) -> bool:
+    """Tell a failure worth another attempt from a permanent HTTP answer such as 404."""
+    return not isinstance(error, HTTPError) or error.code in (408, 429) or error.code >= 500
 
 
 def source_catalog(url: str, fetch: Fetch) -> dict[str, Any]:
